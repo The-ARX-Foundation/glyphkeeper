@@ -1,0 +1,26 @@
+glyph,answer,extra
+What are the 6 base glyphs in Nomai writing?,"Line, Bend, Square, Pentagon, Hexagon, Octagon. These combine in pairs to form letters.",nomai
+How does Nomai encoding work? (Procedure),Message → Unicode to Integer → 2D Glyph Grid → Parametric Spiral Curve → Transform Glyphs to Spiral Space → Draw Connection Lines → Final Spiral,nomai
+What makes Nomai spirals deterministic?,Same message always produces identical spiral. The encoding is mathematical and procedural—no variation or ambiguity. The algorithm is public.,nomai
+How do Nomai represent vowels?,Vowels attach to consonants on word dots. Reading order depends on consonant type: consonants start top row; vowels start left column. Double vowels create connected glyphs.,nomai
+What does Nomai handwriting variation reveal?,Curve precision = author's mental clarity/agitation. Messy spirals reveal emotional content. Different authors' handwriting is visually distinguishable.,nomai
+Why are spirals significant to Nomai culture?,"Spirals represent growth, recursion, and the infinite. They are fractal—self-similar at every scale. Fits a civilization pursuing knowledge of the cosmos.",nomai
+How does Nomai show collaborative authorship?,Different spirals branch from a common root. Each branch represents a different individual's contribution. Authorship is impossible to hide—it's visually explicit.,nomai
+What is the handwriting mode?,"Configurable ""messiness"" parameter (0=computer clean, 0.5=clean handwriting, 1.0=messy, 2.0=child's writing). Adds controlled randomness to simulate author variation.",nomai
+Where can you encode Nomai spirals?,"nomai-writing.com (web encoder), ow-written-nomai-lang (GitHub Java), NomaiText.jl (Julia). All support arbitrary Unicode.",nomai
+What philosophical truth does Nomai encode?,"Deterministic truth. A message, once encoded, is permanently fixed. The same content always produces the same spiral. Meaning is invariant and verifiable.",nomai
+What are the 4 base consonant shapes in Gallifreyan?,"Ω (curved double), O (circle), ⌢ (curved single), ⊖ (circle + line). Each shape represents a set of consonants, differentiated by dots/lines.",gallifrey
+How do consonant marks work?,"Dots (●, ●●, ●●●) or lines (—, ——, ———) are added to the base shape to specify which letter within that shape's set. E.g., B vs. CH vs. D vs. ND",gallifrey
+How are vowels handled in Gallifreyan?,"Each vowel (A, E, I, O, U) has a unique symbol. Vowels can ""attach"" to consonants (occludes shape) or float independently in word circle. Optional: line across vowel moves it before prior letter.",gallifrey
+What is the reading direction in Gallifreyan?,"Counter-clockwise from bottom of the word circle. Multiple words nest in a sentence circle. Sentences can chain in any arrangement: circular, linear, or branching.",gallifrey
+What is the fundamental Gallifreyan design principle?,"Context-flexible. ""It's okay to bend or break the rules if doing so makes sense in context."" Correctness = readability. Rules are guides, not laws.",gallifrey
+How do numbers work in Gallifreyan?,"Concentric rings: each ring = one digit. Each line adds 1, each circle adds 5 (1 circle + 2 lines = 7). Decimal point = thicker line. Line through center = negative.",gallifrey
+What advanced technique stacks consonants?,"Consecutive consonants of the same shape can stack with increasing thickness. S, T, R (all ⌢) stack as thin/medium/thick to show reading order.",gallifrey
+How can long words be nested?,"Smaller word/sentence circle in center of existing one. Nested texts read outer to inner, allowing very long messages in compact form.",gallifrey
+What is the START HERE symbol?,Optional marker showing readers where to begin. Direction indicated by filled dot position. Useful for writing on surfaces that can rotate.,gallifrey
+What defines Gallifreyan mastery?,Developing personal artistic style while maintaining legibility. Different artists produce wildly different aesthetics for identical content. Rules are tools for achieving clarity.,gallifrey
+Nomai vs Gallifreyan: Which is deterministic?,Nomai is deterministic—same message always = same spiral. Gallifreyan is context-flexible—same message can be written many ways. One says truth is invariant; other says truth is interpretation.,both
+Which system emphasizes algorithm and which emphasizes art?,"Nomai = algorithmic, procedural, verifiable. Gallifreyan = artistic, flexible, expressive. Nomai suits scientists; Gallifreyan suits artists.",both
+How do collaborative contributions appear in each system?,Nomai: separate spiral branches from common root (authorship explicit). Gallifreyan: interlocked word circles (authorship implicit in style).,both
+Nomai uses spirals; Gallifreyan uses circles. Why?,"Nomai spirals = growth, recursion, infinity, fractals. Gallifreyan circles = complete, timeless, cyclical. Forms reflect civilization philosophy.",both
+Which system is better for preserving exact meaning?,Nomai. Deterministic encoding means meaning cannot be misinterpreted. Gallifreyan prioritizes legibility over uniqueness—multiple encodings possible.,both

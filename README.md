@@ -8,7 +8,7 @@ Each script gets an interactive study page with its history, a character chart a
 
 ## Status
 
-12 of 24 core scripts are complete, plus 7 extras (circular and fictional scripts, ciphers, ASL fingerspelling and specialist Mandarin vocabulary). [`scripts.json`](scripts.json) is the single record of what's done. The 12 scripts still to build are open [issues](../../issues), each with a done-when checklist.
+12 of 24 core scripts are complete, plus 7 extras (circular and fictional scripts, ciphers, ASL fingerspelling and specialist Mandarin vocabulary). [`scripts.json`](scripts.json) is the single record of what's done. Mandarin, Kanji and Egyptian are partial: 20, 10 and 10 characters so far (#13). The 12 scripts still to build are open [issues](../../issues), each with a done-when checklist.
 
 | Completed | Page |
 |---|---|
@@ -16,6 +16,10 @@ Each script gets an interactive study page with its history, a character chart a
 | Chinese Hanzi, Japanese Kanji, Egyptian Hieroglyphs | `study/review.html` |
 | Elder Futhark | `elder-futhark.html` |
 | Nomai, Circular Gallifreyan, Trithemian ciphers, ASL fingerspelling | top level |
+
+## Anki decks
+
+Every script is also an [Anki](https://apps.ankiweb.net/) deck, so you can study on your phone and keep your progress: **[download Glyphkeeper.apkg](https://github.com/The-ARX-Foundation/glyphkeeper/releases/latest/download/Glyphkeeper.apkg)** (836 notes, 1,621 cards). Single-script decks and CSVs are in [`anki/decks/`](anki/decks/); see [`anki/README.md`](anki/README.md).
 
 ## Layout
 
@@ -27,6 +31,7 @@ learn/            one standalone learner per script
 study/            review session, SR dashboard, flashcards
 vocab/            Mandarin word lists
 scripts.json      status registry
+anki/             Anki deck builder and decks
 docs/TODO.md      what's done and what's next
 docs/TRANSFER.md  the original Phase 1 handoff spec
 ```

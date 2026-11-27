@@ -1,0 +1,4241 @@
+{
+ "bamum": [
+  {
+   "g": "ꚠ",
+   "a": "a",
+   "x": "Vowels · U+A6A0"
+  },
+  {
+   "g": "ꚢ",
+   "a": "u",
+   "x": "Vowels · U+A6A2"
+  },
+  {
+   "g": "ꚤ",
+   "a": "e",
+   "x": "Vowels · U+A6A4"
+  },
+  {
+   "g": "ꚧ",
+   "a": "ɔ",
+   "x": "Vowels · U+A6A7"
+  },
+  {
+   "g": "ꚩ",
+   "a": "i",
+   "x": "Vowels · U+A6A9"
+  },
+  {
+   "g": "ꚦ",
+   "a": "tə",
+   "x": "Vowels · U+A6A6"
+  },
+  {
+   "g": "ꚡ",
+   "a": "ka",
+   "x": "K- family · U+A6A1"
+  },
+  {
+   "g": "ꚣ",
+   "a": "ku",
+   "x": "K- family · U+A6A3"
+  },
+  {
+   "g": "ꚺ",
+   "a": "kye",
+   "x": "K- family · U+A6BA"
+  },
+  {
+   "g": "ꚻ",
+   "a": "kɛt",
+   "x": "K- family · U+A6BB"
+  },
+  {
+   "g": "ꛥ",
+   "a": "ki",
+   "x": "K- family · U+A6E5"
+  },
+  {
+   "g": "ꛟ",
+   "a": "kɔ",
+   "x": "K- family · U+A6DF"
+  },
+  {
+   "g": "ꛄ",
+   "a": "kɯx",
+   "x": "K- family · U+A6C4"
+  },
+  {
+   "g": "ꛒ",
+   "a": "kɛn",
+   "x": "K- family · U+A6D2"
+  },
+  {
+   "g": "ꛩ",
+   "a": "kpa",
+   "x": "K- family · U+A6E9"
+  },
+  {
+   "g": "ꚫ",
+   "a": "pa",
+   "x": "P/B family · U+A6AB"
+  },
+  {
+   "g": "ꛋ",
+   "a": "pe",
+   "x": "P/B family · U+A6CB"
+  },
+  {
+   "g": "ꛝ",
+   "a": "pi",
+   "x": "P/B family · U+A6DD"
+  },
+  {
+   "g": "ꛈ",
+   "a": "pü",
+   "x": "P/B family · U+A6C8"
+  },
+  {
+   "g": "ꛅ",
+   "a": "pɯx",
+   "x": "P/B family · U+A6C5"
+  },
+  {
+   "g": "ꛗ",
+   "a": "puə",
+   "x": "P/B family · U+A6D7"
+  },
+  {
+   "g": "ꚰ",
+   "a": "taa",
+   "x": "T/D family · U+A6B0"
+  },
+  {
+   "g": "ꛤ",
+   "a": "ti",
+   "x": "T/D family · U+A6E4"
+  },
+  {
+   "g": "ꛨ",
+   "a": "tɛt",
+   "x": "T/D family · U+A6E8"
+  },
+  {
+   "g": "ꚽ",
+   "a": "nu",
+   "x": "N- family · U+A6BD"
+  },
+  {
+   "g": "ꚼ",
+   "a": "nuə",
+   "x": "N- family · U+A6BC"
+  },
+  {
+   "g": "ꛏ",
+   "a": "ni",
+   "x": "N- family · U+A6CF"
+  },
+  {
+   "g": "ꛛ",
+   "a": "na",
+   "x": "N- family · U+A6DB"
+  },
+  {
+   "g": "ꚨ",
+   "a": "nyi",
+   "x": "N- family · U+A6A8"
+  },
+  {
+   "g": "ꚳ",
+   "a": "m",
+   "x": "M- family · U+A6B3"
+  },
+  {
+   "g": "ꚵ",
+   "a": "mu",
+   "x": "M- family · U+A6B5"
+  },
+  {
+   "g": "ꛎ",
+   "a": "mi",
+   "x": "M- family · U+A6CE"
+  },
+  {
+   "g": "ꛣ",
+   "a": "ma",
+   "x": "M- family · U+A6E3"
+  },
+  {
+   "g": "ꛢ",
+   "a": "mɛn",
+   "x": "M- family · U+A6E2"
+  },
+  {
+   "g": "ꛦ",
+   "a": "mɔ",
+   "x": "M- family · U+A6E6"
+  },
+  {
+   "g": "ꚯ",
+   "a": "mee",
+   "x": "M- family · U+A6AF"
+  },
+  {
+   "g": "ꚱ",
+   "a": "ndaa",
+   "x": "Prenasalized · U+A6B1"
+  },
+  {
+   "g": "ꛠ",
+   "a": "mbɛn",
+   "x": "Prenasalized · U+A6E0"
+  },
+  {
+   "g": "ꛧ",
+   "a": "mbaa",
+   "x": "Prenasalized · U+A6E7"
+  },
+  {
+   "g": "ꛔ",
+   "a": "ŋga",
+   "x": "Prenasalized · U+A6D4"
+  },
+  {
+   "g": "ꛇ",
+   "a": "nte",
+   "x": "Prenasalized · U+A6C7"
+  },
+  {
+   "g": "ꛪ",
+   "a": "tɛn",
+   "x": "Prenasalized · U+A6EA"
+  },
+  {
+   "g": "ꛫ",
+   "a": "ntuu",
+   "x": "Prenasalized · U+A6EB"
+  },
+  {
+   "g": "ꛓ",
+   "a": "ŋkwən",
+   "x": "Prenasalized · U+A6D3"
+  },
+  {
+   "g": "ꛕ",
+   "a": "ŋa",
+   "x": "Ŋ- family · U+A6D5"
+  },
+  {
+   "g": "ꚲ",
+   "a": "nʒəm",
+   "x": "NJ/NZ family · U+A6B2"
+  },
+  {
+   "g": "ꚾ",
+   "a": "nʒuə",
+   "x": "NJ/NZ family · U+A6BE"
+  },
+  {
+   "g": "ꛆ",
+   "a": "nʒe",
+   "x": "NJ/NZ family · U+A6C6"
+  },
+  {
+   "g": "ꛃ",
+   "a": "nʃa",
+   "x": "NJ/NZ family · U+A6C3"
+  },
+  {
+   "g": "ꚴ",
+   "a": "suu",
+   "x": "S- family · U+A6B4"
+  },
+  {
+   "g": "ꚷ",
+   "a": "si",
+   "x": "S- family · U+A6B7"
+  },
+  {
+   "g": "ꚹ",
+   "a": "sɯx",
+   "x": "S- family · U+A6B9"
+  },
+  {
+   "g": "ꛬ",
+   "a": "sa",
+   "x": "S- family · U+A6EC"
+  },
+  {
+   "g": "ꚶ",
+   "a": "ʃii",
+   "x": "Ʃ- family · U+A6B6"
+  },
+  {
+   "g": "ꚸ",
+   "a": "ʃɯx",
+   "x": "Ʃ- family · U+A6B8"
+  },
+  {
+   "g": "ꛀ",
+   "a": "ʃu",
+   "x": "Ʃ- family · U+A6C0"
+  },
+  {
+   "g": "ꛖ",
+   "a": "ʃɔ",
+   "x": "Ʃ- family · U+A6D6"
+  },
+  {
+   "g": "ꚥ",
+   "a": "re",
+   "x": "R- family · U+A6A5"
+  },
+  {
+   "g": "ꚬ",
+   "a": "rii",
+   "x": "R- family · U+A6AC"
+  },
+  {
+   "g": "ꚭ",
+   "a": "rie",
+   "x": "R- family · U+A6AD"
+  },
+  {
+   "g": "ꛍ",
+   "a": "ru",
+   "x": "R- family · U+A6CD"
+  },
+  {
+   "g": "ꛐ",
+   "a": "rɯx",
+   "x": "R- family · U+A6D0"
+  },
+  {
+   "g": "ꛑ",
+   "a": "rə",
+   "x": "R- family · U+A6D1"
+  },
+  {
+   "g": "ꛡ",
+   "a": "rɛn",
+   "x": "R- family · U+A6E1"
+  },
+  {
+   "g": "ꚪ",
+   "a": "la",
+   "x": "L- family · U+A6AA"
+  },
+  {
+   "g": "ꚮ",
+   "a": "lee",
+   "x": "L- family · U+A6AE"
+  },
+  {
+   "g": "ꛜ",
+   "a": "li",
+   "x": "L- family · U+A6DC"
+  },
+  {
+   "g": "ꛞ",
+   "a": "lɔʔ",
+   "x": "L- family · U+A6DE"
+  },
+  {
+   "g": "ꛌ",
+   "a": "fe",
+   "x": "F/V family · U+A6CC"
+  },
+  {
+   "g": "ꛘ",
+   "a": "fu",
+   "x": "F/V family · U+A6D8"
+  },
+  {
+   "g": "ꛙ",
+   "a": "fɔm",
+   "x": "F/V family · U+A6D9"
+  },
+  {
+   "g": "ꛭ",
+   "a": "faa",
+   "x": "F/V family · U+A6ED"
+  },
+  {
+   "g": "ꛚ",
+   "a": "wa",
+   "x": "W- family · U+A6DA"
+  },
+  {
+   "g": "ꛉ",
+   "a": "wü",
+   "x": "W- family · U+A6C9"
+  },
+  {
+   "g": "ꛁ",
+   "a": "yu",
+   "x": "Y- family · U+A6C1"
+  },
+  {
+   "g": "ꛂ",
+   "a": "ya",
+   "x": "Y- family · U+A6C2"
+  },
+  {
+   "g": "ꚿ",
+   "a": "yɔʔ",
+   "x": "Y- family · U+A6BF"
+  },
+  {
+   "g": "ꛮ",
+   "a": "vü",
+   "x": "V/Ɣ family · U+A6EE"
+  },
+  {
+   "g": "ꛯ",
+   "a": "ɣɔm",
+   "x": "V/Ɣ family · U+A6EF"
+  }
+ ],
+ "cherokee": [
+  {
+   "g": "Ꭰ",
+   "a": "a",
+   "x": "IPA /a/ · Vowels"
+  },
+  {
+   "g": "Ꭱ",
+   "a": "e",
+   "x": "IPA /e/ · Vowels"
+  },
+  {
+   "g": "Ꭲ",
+   "a": "i",
+   "x": "IPA /i/ · Vowels"
+  },
+  {
+   "g": "Ꭳ",
+   "a": "o",
+   "x": "IPA /o/ · Vowels"
+  },
+  {
+   "g": "Ꭴ",
+   "a": "u",
+   "x": "IPA /u̜/ · Vowels"
+  },
+  {
+   "g": "Ꭵ",
+   "a": "v",
+   "x": "IPA /ə̃/ · Vowels"
+  },
+  {
+   "g": "Ꭶ",
+   "a": "ga",
+   "x": "IPA /ka/ · G- row"
+  },
+  {
+   "g": "Ꭸ",
+   "a": "ge",
+   "x": "IPA /ke/ · G- row"
+  },
+  {
+   "g": "Ꭹ",
+   "a": "gi",
+   "x": "IPA /ki/ · G- row"
+  },
+  {
+   "g": "Ꭺ",
+   "a": "go",
+   "x": "IPA /ko/ · G- row"
+  },
+  {
+   "g": "Ꭻ",
+   "a": "gu",
+   "x": "IPA /ku̜/ · G- row"
+  },
+  {
+   "g": "Ꭼ",
+   "a": "gv",
+   "x": "IPA /kə̃/ · G- row"
+  },
+  {
+   "g": "Ꭷ",
+   "a": "ka",
+   "x": "IPA /kʰa/ · K- row"
+  },
+  {
+   "g": "Ꭽ",
+   "a": "ha",
+   "x": "IPA /ha/ · H- row"
+  },
+  {
+   "g": "Ꭾ",
+   "a": "he",
+   "x": "IPA /he/ · H- row"
+  },
+  {
+   "g": "Ꭿ",
+   "a": "hi",
+   "x": "IPA /hi/ · H- row"
+  },
+  {
+   "g": "Ꮀ",
+   "a": "ho",
+   "x": "IPA /ho/ · H- row"
+  },
+  {
+   "g": "Ꮁ",
+   "a": "hu",
+   "x": "IPA /hu̜/ · H- row"
+  },
+  {
+   "g": "Ꮂ",
+   "a": "hv",
+   "x": "IPA /hə̃/ · H- row"
+  },
+  {
+   "g": "Ꮃ",
+   "a": "la",
+   "x": "IPA /la/ · L- row"
+  },
+  {
+   "g": "Ꮄ",
+   "a": "le",
+   "x": "IPA /le/ · L- row"
+  },
+  {
+   "g": "Ꮅ",
+   "a": "li",
+   "x": "IPA /li/ · L- row"
+  },
+  {
+   "g": "Ꮆ",
+   "a": "lo",
+   "x": "IPA /lo/ · L- row"
+  },
+  {
+   "g": "Ꮇ",
+   "a": "lu",
+   "x": "IPA /lu̜/ · L- row"
+  },
+  {
+   "g": "Ꮈ",
+   "a": "lv",
+   "x": "IPA /lə̃/ · L- row"
+  },
+  {
+   "g": "Ꮉ",
+   "a": "ma",
+   "x": "IPA /ma/ · M- row"
+  },
+  {
+   "g": "Ꮊ",
+   "a": "me",
+   "x": "IPA /me/ · M- row"
+  },
+  {
+   "g": "Ꮋ",
+   "a": "mi",
+   "x": "IPA /mi/ · M- row"
+  },
+  {
+   "g": "Ꮌ",
+   "a": "mo",
+   "x": "IPA /mo/ · M- row"
+  },
+  {
+   "g": "Ꮍ",
+   "a": "mu",
+   "x": "IPA /mu̜/ · M- row"
+  },
+  {
+   "g": "Ꮝ",
+   "a": "mv",
+   "x": "IPA /mə̃/ · M- row"
+  },
+  {
+   "g": "Ꮎ",
+   "a": "na",
+   "x": "IPA /na/ · N- row"
+  },
+  {
+   "g": "Ꮑ",
+   "a": "ne",
+   "x": "IPA /ne/ · N- row"
+  },
+  {
+   "g": "Ꮒ",
+   "a": "ni",
+   "x": "IPA /ni/ · N- row"
+  },
+  {
+   "g": "Ꮓ",
+   "a": "no",
+   "x": "IPA /no/ · N- row"
+  },
+  {
+   "g": "Ꮔ",
+   "a": "nu",
+   "x": "IPA /nu̜/ · N- row"
+  },
+  {
+   "g": "Ꮕ",
+   "a": "nv",
+   "x": "IPA /nə̃/ · N- row"
+  },
+  {
+   "g": "Ꮏ",
+   "a": "hna",
+   "x": "IPA /n̥a/ · N- special"
+  },
+  {
+   "g": "Ꮐ",
+   "a": "nah",
+   "x": "IPA /nah/ · N- special"
+  },
+  {
+   "g": "Ꮖ",
+   "a": "qua",
+   "x": "IPA /kʷa/ · Qu- row"
+  },
+  {
+   "g": "Ꮗ",
+   "a": "que",
+   "x": "IPA /kʷe/ · Qu- row"
+  },
+  {
+   "g": "Ꮘ",
+   "a": "qui",
+   "x": "IPA /kʷi/ · Qu- row"
+  },
+  {
+   "g": "Ꮙ",
+   "a": "quo",
+   "x": "IPA /kʷo/ · Qu- row"
+  },
+  {
+   "g": "Ꮚ",
+   "a": "quu",
+   "x": "IPA /kʷu̜/ · Qu- row"
+  },
+  {
+   "g": "Ꮛ",
+   "a": "quv",
+   "x": "IPA /kʷə̃/ · Qu- row"
+  },
+  {
+   "g": "Ꮜ",
+   "a": "sa",
+   "x": "IPA /sa/ · S- row"
+  },
+  {
+   "g": "Ꮞ",
+   "a": "se",
+   "x": "IPA /se/ · S- row"
+  },
+  {
+   "g": "Ꮟ",
+   "a": "si",
+   "x": "IPA /si/ · S- row"
+  },
+  {
+   "g": "Ꮠ",
+   "a": "so",
+   "x": "IPA /so/ · S- row"
+  },
+  {
+   "g": "Ꮡ",
+   "a": "su",
+   "x": "IPA /su̜/ · S- row"
+  },
+  {
+   "g": "Ꮢ",
+   "a": "sv",
+   "x": "IPA /sə̃/ · S- row"
+  },
+  {
+   "g": "Ꮣ",
+   "a": "da",
+   "x": "IPA /ta/ · D/T- row"
+  },
+  {
+   "g": "Ꮥ",
+   "a": "de",
+   "x": "IPA /te/ · D/T- row"
+  },
+  {
+   "g": "Ꮧ",
+   "a": "di",
+   "x": "IPA /ti/ · D/T- row"
+  },
+  {
+   "g": "Ꮩ",
+   "a": "do",
+   "x": "IPA /to/ · D/T- row"
+  },
+  {
+   "g": "Ꮪ",
+   "a": "du",
+   "x": "IPA /tu̜/ · D/T- row"
+  },
+  {
+   "g": "Ꮫ",
+   "a": "dv",
+   "x": "IPA /tə̃/ · D/T- row"
+  },
+  {
+   "g": "Ꮤ",
+   "a": "ta",
+   "x": "IPA /tʰa/ · T- row"
+  },
+  {
+   "g": "Ꮦ",
+   "a": "te",
+   "x": "IPA /tʰe/ · T- row"
+  },
+  {
+   "g": "Ꮨ",
+   "a": "ti",
+   "x": "IPA /tʰi/ · T- row"
+  },
+  {
+   "g": "Ꮬ",
+   "a": "dla",
+   "x": "IPA /d͡ɮa/ · Tl- row"
+  },
+  {
+   "g": "Ꮭ",
+   "a": "tla",
+   "x": "IPA /t͡ɬa/ · Tl- row"
+  },
+  {
+   "g": "Ꮮ",
+   "a": "tle",
+   "x": "IPA /t͡ɬe/ · Tl- row"
+  },
+  {
+   "g": "Ꮯ",
+   "a": "tli",
+   "x": "IPA /t͡ɬi/ · Tl- row"
+  },
+  {
+   "g": "Ꮰ",
+   "a": "tlo",
+   "x": "IPA /t͡ɬo/ · Tl- row"
+  },
+  {
+   "g": "Ꮱ",
+   "a": "tlu",
+   "x": "IPA /t͡ɬu̜/ · Tl- row"
+  },
+  {
+   "g": "Ꮲ",
+   "a": "tlv",
+   "x": "IPA /t͡ɬə̃/ · Tl- extra"
+  },
+  {
+   "g": "Ꮳ",
+   "a": "tsa",
+   "x": "IPA /d͡ʒa/ · Ts- row"
+  },
+  {
+   "g": "Ꮴ",
+   "a": "tse",
+   "x": "IPA /d͡ʒe/ · Ts- row"
+  },
+  {
+   "g": "Ꮵ",
+   "a": "tsi",
+   "x": "IPA /d͡ʒi/ · Ts- row"
+  },
+  {
+   "g": "Ꮶ",
+   "a": "tso",
+   "x": "IPA /d͡ʒo/ · Ts- row"
+  },
+  {
+   "g": "Ꮷ",
+   "a": "tsu",
+   "x": "IPA /d͡ʒu̜/ · Ts- row"
+  },
+  {
+   "g": "Ꮸ",
+   "a": "tsv",
+   "x": "IPA /d͡ʒə̃/ · Ts- row"
+  },
+  {
+   "g": "Ꮹ",
+   "a": "wa",
+   "x": "IPA /ɰa/ · W- row"
+  },
+  {
+   "g": "Ꮺ",
+   "a": "we",
+   "x": "IPA /ɰe/ · W- row"
+  },
+  {
+   "g": "Ꮻ",
+   "a": "wi",
+   "x": "IPA /ɰi/ · W- row"
+  },
+  {
+   "g": "Ꮼ",
+   "a": "wo",
+   "x": "IPA /ɰo/ · W- row"
+  },
+  {
+   "g": "Ꮽ",
+   "a": "wu",
+   "x": "IPA /ɰu̜/ · W- row"
+  },
+  {
+   "g": "Ꮾ",
+   "a": "wv",
+   "x": "IPA /ɰə̃/ · W- row"
+  },
+  {
+   "g": "Ꮿ",
+   "a": "ya",
+   "x": "IPA /ja/ · Y- row"
+  },
+  {
+   "g": "Ᏸ",
+   "a": "ye",
+   "x": "IPA /je/ · Y- row"
+  },
+  {
+   "g": "Ᏹ",
+   "a": "yi",
+   "x": "IPA /ji/ · Y- row"
+  },
+  {
+   "g": "Ᏺ",
+   "a": "yo",
+   "x": "IPA /jo/ · Y- row"
+  },
+  {
+   "g": "Ᏻ",
+   "a": "yu",
+   "x": "IPA /ju̜/ · Y- row"
+  },
+  {
+   "g": "Ᏼ",
+   "a": "yv",
+   "x": "IPA /jə̃/ · Y- row"
+  }
+ ],
+ "cree": [
+  {
+   "g": "ᐁ",
+   "a": "e",
+   "x": "vowel"
+  },
+  {
+   "g": "ᐃ",
+   "a": "i",
+   "x": "vowel"
+  },
+  {
+   "g": "ᐅ",
+   "a": "o",
+   "x": "vowel"
+  },
+  {
+   "g": "ᐊ",
+   "a": "a",
+   "x": "vowel"
+  },
+  {
+   "g": "ᐯ",
+   "a": "pe",
+   "x": "p- series"
+  },
+  {
+   "g": "ᐱ",
+   "a": "pi",
+   "x": "p- series"
+  },
+  {
+   "g": "ᐳ",
+   "a": "po",
+   "x": "p- series"
+  },
+  {
+   "g": "ᐸ",
+   "a": "pa",
+   "x": "p- series"
+  },
+  {
+   "g": "ᑉ",
+   "a": "p (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᑌ",
+   "a": "te",
+   "x": "t- series"
+  },
+  {
+   "g": "ᑎ",
+   "a": "ti",
+   "x": "t- series"
+  },
+  {
+   "g": "ᑐ",
+   "a": "to",
+   "x": "t- series"
+  },
+  {
+   "g": "ᑕ",
+   "a": "ta",
+   "x": "t- series"
+  },
+  {
+   "g": "ᑦ",
+   "a": "t (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᑫ",
+   "a": "ke",
+   "x": "k- series"
+  },
+  {
+   "g": "ᑭ",
+   "a": "ki",
+   "x": "k- series"
+  },
+  {
+   "g": "ᑯ",
+   "a": "ko",
+   "x": "k- series"
+  },
+  {
+   "g": "ᑲ",
+   "a": "ka",
+   "x": "k- series"
+  },
+  {
+   "g": "ᒃ",
+   "a": "k (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᒉ",
+   "a": "ce",
+   "x": "c- series"
+  },
+  {
+   "g": "ᒋ",
+   "a": "ci",
+   "x": "c- series"
+  },
+  {
+   "g": "ᒍ",
+   "a": "co",
+   "x": "c- series"
+  },
+  {
+   "g": "ᒐ",
+   "a": "ca",
+   "x": "c- series"
+  },
+  {
+   "g": "ᒡ",
+   "a": "c (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᒣ",
+   "a": "me",
+   "x": "m- series"
+  },
+  {
+   "g": "ᒥ",
+   "a": "mi",
+   "x": "m- series"
+  },
+  {
+   "g": "ᒧ",
+   "a": "mo",
+   "x": "m- series"
+  },
+  {
+   "g": "ᒪ",
+   "a": "ma",
+   "x": "m- series"
+  },
+  {
+   "g": "ᒻ",
+   "a": "m (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᓀ",
+   "a": "ne",
+   "x": "n- series"
+  },
+  {
+   "g": "ᓂ",
+   "a": "ni",
+   "x": "n- series"
+  },
+  {
+   "g": "ᓄ",
+   "a": "no",
+   "x": "n- series"
+  },
+  {
+   "g": "ᓇ",
+   "a": "na",
+   "x": "n- series"
+  },
+  {
+   "g": "ᓐ",
+   "a": "n (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᓭ",
+   "a": "se",
+   "x": "s- series"
+  },
+  {
+   "g": "ᓯ",
+   "a": "si",
+   "x": "s- series"
+  },
+  {
+   "g": "ᓱ",
+   "a": "so",
+   "x": "s- series"
+  },
+  {
+   "g": "ᓴ",
+   "a": "sa",
+   "x": "s- series"
+  },
+  {
+   "g": "ᔅ",
+   "a": "s (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᔦ",
+   "a": "ye",
+   "x": "y- series"
+  },
+  {
+   "g": "ᔨ",
+   "a": "yi",
+   "x": "y- series"
+  },
+  {
+   "g": "ᔪ",
+   "a": "yo",
+   "x": "y- series"
+  },
+  {
+   "g": "ᔭ",
+   "a": "ya",
+   "x": "y- series"
+  },
+  {
+   "g": "ᔾ",
+   "a": "y (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᐍ",
+   "a": "we",
+   "x": "w- series"
+  },
+  {
+   "g": "ᐏ",
+   "a": "wi",
+   "x": "w- series"
+  },
+  {
+   "g": "ᐑ",
+   "a": "wo",
+   "x": "w- series"
+  },
+  {
+   "g": "ᐘ",
+   "a": "wa",
+   "x": "w- series"
+  },
+  {
+   "g": "ᐤ",
+   "a": "w (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᓓ",
+   "a": "le",
+   "x": "l- series"
+  },
+  {
+   "g": "ᓕ",
+   "a": "li",
+   "x": "l- series"
+  },
+  {
+   "g": "ᓗ",
+   "a": "lo",
+   "x": "l- series"
+  },
+  {
+   "g": "ᓚ",
+   "a": "la",
+   "x": "l- series"
+  },
+  {
+   "g": "ᓪ",
+   "a": "l (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᕃ",
+   "a": "re",
+   "x": "r- series"
+  },
+  {
+   "g": "ᕆ",
+   "a": "ri",
+   "x": "r- series"
+  },
+  {
+   "g": "ᕈ",
+   "a": "ro",
+   "x": "r- series"
+  },
+  {
+   "g": "ᕋ",
+   "a": "ra",
+   "x": "r- series"
+  },
+  {
+   "g": "ᕐ",
+   "a": "r (final)",
+   "x": "final"
+  },
+  {
+   "g": "ᐦ",
+   "a": "hi",
+   "x": "h- series"
+  }
+ ],
+ "linearb": [
+  {
+   "g": "𐀀",
+   "a": "a",
+   "x": "vowel"
+  },
+  {
+   "g": "𐀁",
+   "a": "e",
+   "x": "vowel"
+  },
+  {
+   "g": "𐀂",
+   "a": "i",
+   "x": "vowel"
+  },
+  {
+   "g": "𐀃",
+   "a": "o",
+   "x": "vowel"
+  },
+  {
+   "g": "𐀄",
+   "a": "u",
+   "x": "vowel"
+  },
+  {
+   "g": "𐀅",
+   "a": "da",
+   "x": "d- series"
+  },
+  {
+   "g": "𐀆",
+   "a": "de",
+   "x": "d- series"
+  },
+  {
+   "g": "𐀇",
+   "a": "di",
+   "x": "d- series"
+  },
+  {
+   "g": "𐀈",
+   "a": "do",
+   "x": "d- series"
+  },
+  {
+   "g": "𐀉",
+   "a": "du",
+   "x": "d- series"
+  },
+  {
+   "g": "𐀊",
+   "a": "ja",
+   "x": "j- series"
+  },
+  {
+   "g": "𐀋",
+   "a": "je",
+   "x": "j- series"
+  },
+  {
+   "g": "𐀍",
+   "a": "jo",
+   "x": "j- series"
+  },
+  {
+   "g": "𐀏",
+   "a": "ka",
+   "x": "k- series"
+  },
+  {
+   "g": "𐀐",
+   "a": "ke",
+   "x": "k- series"
+  },
+  {
+   "g": "𐀑",
+   "a": "ki",
+   "x": "k- series"
+  },
+  {
+   "g": "𐀒",
+   "a": "ko",
+   "x": "k- series"
+  },
+  {
+   "g": "𐀓",
+   "a": "ku",
+   "x": "k- series"
+  },
+  {
+   "g": "𐀔",
+   "a": "ma",
+   "x": "m- series"
+  },
+  {
+   "g": "𐀕",
+   "a": "me",
+   "x": "m- series"
+  },
+  {
+   "g": "𐀖",
+   "a": "mi",
+   "x": "m- series"
+  },
+  {
+   "g": "𐀗",
+   "a": "mo",
+   "x": "m- series"
+  },
+  {
+   "g": "𐀘",
+   "a": "mu",
+   "x": "m- series"
+  },
+  {
+   "g": "𐀙",
+   "a": "na",
+   "x": "n- series"
+  },
+  {
+   "g": "𐀚",
+   "a": "ne",
+   "x": "n- series"
+  },
+  {
+   "g": "𐀛",
+   "a": "ni",
+   "x": "n- series"
+  },
+  {
+   "g": "𐀜",
+   "a": "no",
+   "x": "n- series"
+  },
+  {
+   "g": "𐀝",
+   "a": "nu",
+   "x": "n- series"
+  },
+  {
+   "g": "𐀞",
+   "a": "pa",
+   "x": "p- series"
+  },
+  {
+   "g": "𐀟",
+   "a": "pe",
+   "x": "p- series"
+  },
+  {
+   "g": "𐀠",
+   "a": "pi",
+   "x": "p- series"
+  },
+  {
+   "g": "𐀢",
+   "a": "pu",
+   "x": "p- series"
+  },
+  {
+   "g": "𐀣",
+   "a": "qa",
+   "x": "q- series"
+  },
+  {
+   "g": "𐀤",
+   "a": "qe",
+   "x": "q- series"
+  },
+  {
+   "g": "𐀥",
+   "a": "qi",
+   "x": "q- series"
+  },
+  {
+   "g": "𐀦",
+   "a": "qo",
+   "x": "q- series"
+  },
+  {
+   "g": "𐀨",
+   "a": "ra",
+   "x": "r- series"
+  },
+  {
+   "g": "𐀩",
+   "a": "re",
+   "x": "r- series"
+  },
+  {
+   "g": "𐀪",
+   "a": "ri",
+   "x": "r- series"
+  },
+  {
+   "g": "𐀫",
+   "a": "ro",
+   "x": "r- series"
+  },
+  {
+   "g": "𐀬",
+   "a": "ru",
+   "x": "r- series"
+  },
+  {
+   "g": "𐀭",
+   "a": "sa",
+   "x": "s- series"
+  },
+  {
+   "g": "𐀮",
+   "a": "se",
+   "x": "s- series"
+  },
+  {
+   "g": "𐀯",
+   "a": "si",
+   "x": "s- series"
+  },
+  {
+   "g": "𐀰",
+   "a": "so",
+   "x": "s- series"
+  },
+  {
+   "g": "𐀱",
+   "a": "su",
+   "x": "s- series"
+  },
+  {
+   "g": "𐀲",
+   "a": "ta",
+   "x": "t- series"
+  },
+  {
+   "g": "𐀳",
+   "a": "te",
+   "x": "t- series"
+  },
+  {
+   "g": "𐀴",
+   "a": "ti",
+   "x": "t- series"
+  },
+  {
+   "g": "𐀵",
+   "a": "to",
+   "x": "t- series"
+  },
+  {
+   "g": "𐀶",
+   "a": "tu",
+   "x": "t- series"
+  },
+  {
+   "g": "𐀷",
+   "a": "wa",
+   "x": "w- series"
+  },
+  {
+   "g": "𐀸",
+   "a": "we",
+   "x": "w- series"
+  },
+  {
+   "g": "𐀹",
+   "a": "wi",
+   "x": "w- series"
+  },
+  {
+   "g": "𐀺",
+   "a": "wo",
+   "x": "w- series"
+  },
+  {
+   "g": "𐀼",
+   "a": "za",
+   "x": "z- series"
+  },
+  {
+   "g": "𐀽",
+   "a": "ze",
+   "x": "z- series"
+  },
+  {
+   "g": "𐀿",
+   "a": "zo",
+   "x": "z- series"
+  }
+ ],
+ "kana": [
+  {
+   "g": "あ",
+   "a": "a",
+   "x": "hiragana"
+  },
+  {
+   "g": "ア",
+   "a": "a",
+   "x": "katakana"
+  },
+  {
+   "g": "い",
+   "a": "i",
+   "x": "hiragana"
+  },
+  {
+   "g": "イ",
+   "a": "i",
+   "x": "katakana"
+  },
+  {
+   "g": "う",
+   "a": "u",
+   "x": "hiragana"
+  },
+  {
+   "g": "ウ",
+   "a": "u",
+   "x": "katakana"
+  },
+  {
+   "g": "え",
+   "a": "e",
+   "x": "hiragana"
+  },
+  {
+   "g": "エ",
+   "a": "e",
+   "x": "katakana"
+  },
+  {
+   "g": "お",
+   "a": "o",
+   "x": "hiragana"
+  },
+  {
+   "g": "オ",
+   "a": "o",
+   "x": "katakana"
+  },
+  {
+   "g": "か",
+   "a": "ka",
+   "x": "hiragana"
+  },
+  {
+   "g": "カ",
+   "a": "ka",
+   "x": "katakana"
+  },
+  {
+   "g": "き",
+   "a": "ki",
+   "x": "hiragana"
+  },
+  {
+   "g": "キ",
+   "a": "ki",
+   "x": "katakana"
+  },
+  {
+   "g": "く",
+   "a": "ku",
+   "x": "hiragana"
+  },
+  {
+   "g": "ク",
+   "a": "ku",
+   "x": "katakana"
+  },
+  {
+   "g": "け",
+   "a": "ke",
+   "x": "hiragana"
+  },
+  {
+   "g": "ケ",
+   "a": "ke",
+   "x": "katakana"
+  },
+  {
+   "g": "こ",
+   "a": "ko",
+   "x": "hiragana"
+  },
+  {
+   "g": "コ",
+   "a": "ko",
+   "x": "katakana"
+  },
+  {
+   "g": "さ",
+   "a": "sa",
+   "x": "hiragana"
+  },
+  {
+   "g": "サ",
+   "a": "sa",
+   "x": "katakana"
+  },
+  {
+   "g": "し",
+   "a": "shi",
+   "x": "hiragana"
+  },
+  {
+   "g": "シ",
+   "a": "shi",
+   "x": "katakana"
+  },
+  {
+   "g": "す",
+   "a": "su",
+   "x": "hiragana"
+  },
+  {
+   "g": "ス",
+   "a": "su",
+   "x": "katakana"
+  },
+  {
+   "g": "せ",
+   "a": "se",
+   "x": "hiragana"
+  },
+  {
+   "g": "セ",
+   "a": "se",
+   "x": "katakana"
+  },
+  {
+   "g": "そ",
+   "a": "so",
+   "x": "hiragana"
+  },
+  {
+   "g": "ソ",
+   "a": "so",
+   "x": "katakana"
+  },
+  {
+   "g": "た",
+   "a": "ta",
+   "x": "hiragana"
+  },
+  {
+   "g": "タ",
+   "a": "ta",
+   "x": "katakana"
+  },
+  {
+   "g": "ち",
+   "a": "chi",
+   "x": "hiragana"
+  },
+  {
+   "g": "チ",
+   "a": "chi",
+   "x": "katakana"
+  },
+  {
+   "g": "つ",
+   "a": "tsu",
+   "x": "hiragana"
+  },
+  {
+   "g": "ツ",
+   "a": "tsu",
+   "x": "katakana"
+  },
+  {
+   "g": "て",
+   "a": "te",
+   "x": "hiragana"
+  },
+  {
+   "g": "テ",
+   "a": "te",
+   "x": "katakana"
+  },
+  {
+   "g": "と",
+   "a": "to",
+   "x": "hiragana"
+  },
+  {
+   "g": "ト",
+   "a": "to",
+   "x": "katakana"
+  },
+  {
+   "g": "な",
+   "a": "na",
+   "x": "hiragana"
+  },
+  {
+   "g": "ナ",
+   "a": "na",
+   "x": "katakana"
+  },
+  {
+   "g": "に",
+   "a": "ni",
+   "x": "hiragana"
+  },
+  {
+   "g": "ニ",
+   "a": "ni",
+   "x": "katakana"
+  },
+  {
+   "g": "ぬ",
+   "a": "nu",
+   "x": "hiragana"
+  },
+  {
+   "g": "ヌ",
+   "a": "nu",
+   "x": "katakana"
+  },
+  {
+   "g": "ね",
+   "a": "ne",
+   "x": "hiragana"
+  },
+  {
+   "g": "ネ",
+   "a": "ne",
+   "x": "katakana"
+  },
+  {
+   "g": "の",
+   "a": "no",
+   "x": "hiragana"
+  },
+  {
+   "g": "ノ",
+   "a": "no",
+   "x": "katakana"
+  },
+  {
+   "g": "は",
+   "a": "ha",
+   "x": "hiragana"
+  },
+  {
+   "g": "ハ",
+   "a": "ha",
+   "x": "katakana"
+  },
+  {
+   "g": "ひ",
+   "a": "hi",
+   "x": "hiragana"
+  },
+  {
+   "g": "ヒ",
+   "a": "hi",
+   "x": "katakana"
+  },
+  {
+   "g": "ふ",
+   "a": "fu",
+   "x": "hiragana"
+  },
+  {
+   "g": "フ",
+   "a": "fu",
+   "x": "katakana"
+  },
+  {
+   "g": "へ",
+   "a": "he",
+   "x": "hiragana"
+  },
+  {
+   "g": "ヘ",
+   "a": "he",
+   "x": "katakana"
+  },
+  {
+   "g": "ほ",
+   "a": "ho",
+   "x": "hiragana"
+  },
+  {
+   "g": "ホ",
+   "a": "ho",
+   "x": "katakana"
+  },
+  {
+   "g": "ま",
+   "a": "ma",
+   "x": "hiragana"
+  },
+  {
+   "g": "マ",
+   "a": "ma",
+   "x": "katakana"
+  },
+  {
+   "g": "み",
+   "a": "mi",
+   "x": "hiragana"
+  },
+  {
+   "g": "ミ",
+   "a": "mi",
+   "x": "katakana"
+  },
+  {
+   "g": "む",
+   "a": "mu",
+   "x": "hiragana"
+  },
+  {
+   "g": "ム",
+   "a": "mu",
+   "x": "katakana"
+  },
+  {
+   "g": "め",
+   "a": "me",
+   "x": "hiragana"
+  },
+  {
+   "g": "メ",
+   "a": "me",
+   "x": "katakana"
+  },
+  {
+   "g": "も",
+   "a": "mo",
+   "x": "hiragana"
+  },
+  {
+   "g": "モ",
+   "a": "mo",
+   "x": "katakana"
+  },
+  {
+   "g": "や",
+   "a": "ya",
+   "x": "hiragana"
+  },
+  {
+   "g": "ヤ",
+   "a": "ya",
+   "x": "katakana"
+  },
+  {
+   "g": "ゆ",
+   "a": "yu",
+   "x": "hiragana"
+  },
+  {
+   "g": "ユ",
+   "a": "yu",
+   "x": "katakana"
+  },
+  {
+   "g": "よ",
+   "a": "yo",
+   "x": "hiragana"
+  },
+  {
+   "g": "ヨ",
+   "a": "yo",
+   "x": "katakana"
+  },
+  {
+   "g": "ら",
+   "a": "ra",
+   "x": "hiragana"
+  },
+  {
+   "g": "ラ",
+   "a": "ra",
+   "x": "katakana"
+  },
+  {
+   "g": "り",
+   "a": "ri",
+   "x": "hiragana"
+  },
+  {
+   "g": "リ",
+   "a": "ri",
+   "x": "katakana"
+  },
+  {
+   "g": "る",
+   "a": "ru",
+   "x": "hiragana"
+  },
+  {
+   "g": "ル",
+   "a": "ru",
+   "x": "katakana"
+  },
+  {
+   "g": "れ",
+   "a": "re",
+   "x": "hiragana"
+  },
+  {
+   "g": "レ",
+   "a": "re",
+   "x": "katakana"
+  },
+  {
+   "g": "ろ",
+   "a": "ro",
+   "x": "hiragana"
+  },
+  {
+   "g": "ロ",
+   "a": "ro",
+   "x": "katakana"
+  },
+  {
+   "g": "わ",
+   "a": "wa",
+   "x": "hiragana"
+  },
+  {
+   "g": "ワ",
+   "a": "wa",
+   "x": "katakana"
+  },
+  {
+   "g": "を",
+   "a": "wo",
+   "x": "hiragana"
+  },
+  {
+   "g": "ヲ",
+   "a": "wo",
+   "x": "katakana"
+  },
+  {
+   "g": "ん",
+   "a": "n",
+   "x": "hiragana"
+  },
+  {
+   "g": "ン",
+   "a": "n",
+   "x": "katakana"
+  }
+ ],
+ "mende": [
+  {
+   "g": "𞠀",
+   "a": "ki",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠁",
+   "a": "ka",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠂",
+   "a": "ku",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠃",
+   "a": "kee",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠄",
+   "a": "kɛ",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠅",
+   "a": "koo",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠆",
+   "a": "kɔ",
+   "x": "Ki- series"
+  },
+  {
+   "g": "𞠇",
+   "a": "wi",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠈",
+   "a": "wa",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠉",
+   "a": "wu",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠊",
+   "a": "wee",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠋",
+   "a": "wɛ",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠌",
+   "a": "woo",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠍",
+   "a": "wɔ",
+   "x": "W- series"
+  },
+  {
+   "g": "𞠎",
+   "a": "mi",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠏",
+   "a": "ma",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠐",
+   "a": "mu",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠑",
+   "a": "mee",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠒",
+   "a": "mɛ",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠓",
+   "a": "moo",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠔",
+   "a": "mɔ",
+   "x": "M- series"
+  },
+  {
+   "g": "𞠕",
+   "a": "bi",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠖",
+   "a": "ba",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠗",
+   "a": "bu",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠘",
+   "a": "bee",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠙",
+   "a": "bɛ",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠚",
+   "a": "boo",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠛",
+   "a": "bɔ",
+   "x": "B- series"
+  },
+  {
+   "g": "𞠜",
+   "a": "i",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠝",
+   "a": "a",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠞",
+   "a": "u",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠟",
+   "a": "ee",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠠",
+   "a": "ɛ",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠡",
+   "a": "oo",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠢",
+   "a": "ɔ",
+   "x": "Vowels"
+  },
+  {
+   "g": "𞠣",
+   "a": "si",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠤",
+   "a": "sa",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠥",
+   "a": "su",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠦",
+   "a": "see",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠧",
+   "a": "sɛ",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠨",
+   "a": "soo",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠩",
+   "a": "sɔ",
+   "x": "S- series"
+  },
+  {
+   "g": "𞠪",
+   "a": "li",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠫",
+   "a": "la",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠬",
+   "a": "lu",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠭",
+   "a": "lee",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠮",
+   "a": "lɛ",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠯",
+   "a": "loo",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠰",
+   "a": "lɔ",
+   "x": "L- series"
+  },
+  {
+   "g": "𞠱",
+   "a": "di",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠲",
+   "a": "da",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠳",
+   "a": "du",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠴",
+   "a": "dee",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠵",
+   "a": "dɛ",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠶",
+   "a": "doo",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠷",
+   "a": "dɔ",
+   "x": "D- series"
+  },
+  {
+   "g": "𞠸",
+   "a": "ti",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠹",
+   "a": "ta",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠺",
+   "a": "tu",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠻",
+   "a": "tee",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠼",
+   "a": "tɛ",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠽",
+   "a": "too",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠾",
+   "a": "tɔ",
+   "x": "T- series"
+  },
+  {
+   "g": "𞠿",
+   "a": "ji",
+   "x": "J- series"
+  },
+  {
+   "g": "𞡀",
+   "a": "ja",
+   "x": "J- series"
+  },
+  {
+   "g": "𞡁",
+   "a": "ju",
+   "x": "J- series"
+  },
+  {
+   "g": "𞡂",
+   "a": "jee",
+   "x": "J- series"
+  },
+  {
+   "g": "𞡃",
+   "a": "jɛ",
+   "x": "J- series"
+  },
+  {
+   "g": "𞡄",
+   "a": "joo",
+   "x": "J- series"
+  },
+  {
+   "g": "𞡅",
+   "a": "jɔ",
+   "x": "J- series"
+  }
+ ],
+ "vai": [
+  {
+   "g": "ꔀ",
+   "a": "ee",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔁ",
+   "a": "en",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔂ",
+   "a": "hee",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔄ",
+   "a": "i",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔅ",
+   "a": "a",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔆ",
+   "a": "an",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔇ",
+   "a": "o",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔈ",
+   "a": "on",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔉ",
+   "a": "u",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔊ",
+   "a": "un",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔋ",
+   "a": "ɔ",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔌ",
+   "a": "ɛ",
+   "x": "Vowels"
+  },
+  {
+   "g": "ꔍ",
+   "a": "he",
+   "x": "H- series"
+  },
+  {
+   "g": "ꔎ",
+   "a": "hi",
+   "x": "H- series"
+  },
+  {
+   "g": "ꔐ",
+   "a": "ha",
+   "x": "H- series"
+  },
+  {
+   "g": "ꔒ",
+   "a": "ho",
+   "x": "H- series"
+  },
+  {
+   "g": "ꔓ",
+   "a": "hu",
+   "x": "H- series"
+  },
+  {
+   "g": "ꔔ",
+   "a": "hɔ",
+   "x": "H- series"
+  },
+  {
+   "g": "ꔖ",
+   "a": "we",
+   "x": "W- series"
+  },
+  {
+   "g": "ꔘ",
+   "a": "wi",
+   "x": "W- series"
+  },
+  {
+   "g": "ꔚ",
+   "a": "wa",
+   "x": "W- series"
+  },
+  {
+   "g": "ꔛ",
+   "a": "wo",
+   "x": "W- series"
+  },
+  {
+   "g": "ꔜ",
+   "a": "wu",
+   "x": "W- series"
+  },
+  {
+   "g": "ꔞ",
+   "a": "pe",
+   "x": "P- series"
+  },
+  {
+   "g": "ꔠ",
+   "a": "pi",
+   "x": "P- series"
+  },
+  {
+   "g": "ꔡ",
+   "a": "pa",
+   "x": "P- series"
+  },
+  {
+   "g": "ꔢ",
+   "a": "po",
+   "x": "P- series"
+  },
+  {
+   "g": "ꔣ",
+   "a": "pu",
+   "x": "P- series"
+  },
+  {
+   "g": "ꔤ",
+   "a": "pɔ",
+   "x": "P- series"
+  },
+  {
+   "g": "ꔧ",
+   "a": "be",
+   "x": "B- series"
+  },
+  {
+   "g": "ꔨ",
+   "a": "bi",
+   "x": "B- series"
+  },
+  {
+   "g": "ꔩ",
+   "a": "ba",
+   "x": "B- series"
+  },
+  {
+   "g": "ꔪ",
+   "a": "bo",
+   "x": "B- series"
+  },
+  {
+   "g": "ꔫ",
+   "a": "bu",
+   "x": "B- series"
+  },
+  {
+   "g": "ꔱ",
+   "a": "de",
+   "x": "D- series"
+  },
+  {
+   "g": "ꔲ",
+   "a": "di",
+   "x": "D- series"
+  },
+  {
+   "g": "ꔳ",
+   "a": "da",
+   "x": "D- series"
+  },
+  {
+   "g": "ꔴ",
+   "a": "do",
+   "x": "D- series"
+  },
+  {
+   "g": "ꔵ",
+   "a": "du",
+   "x": "D- series"
+  },
+  {
+   "g": "ꔶ",
+   "a": "te",
+   "x": "T- series"
+  },
+  {
+   "g": "ꔸ",
+   "a": "ti",
+   "x": "T- series"
+  },
+  {
+   "g": "ꔹ",
+   "a": "ta",
+   "x": "T- series"
+  },
+  {
+   "g": "ꔺ",
+   "a": "to",
+   "x": "T- series"
+  },
+  {
+   "g": "ꔻ",
+   "a": "tu",
+   "x": "T- series"
+  },
+  {
+   "g": "ꕄ",
+   "a": "le",
+   "x": "L- series"
+  },
+  {
+   "g": "ꕅ",
+   "a": "li",
+   "x": "L- series"
+  },
+  {
+   "g": "ꕆ",
+   "a": "la",
+   "x": "L- series"
+  },
+  {
+   "g": "ꕇ",
+   "a": "lo",
+   "x": "L- series"
+  },
+  {
+   "g": "ꕈ",
+   "a": "lu",
+   "x": "L- series"
+  },
+  {
+   "g": "ꕊ",
+   "a": "me",
+   "x": "M- series"
+  },
+  {
+   "g": "ꕋ",
+   "a": "mi",
+   "x": "M- series"
+  },
+  {
+   "g": "ꕌ",
+   "a": "ma",
+   "x": "M- series"
+  },
+  {
+   "g": "ꕍ",
+   "a": "mo",
+   "x": "M- series"
+  },
+  {
+   "g": "ꕎ",
+   "a": "mu",
+   "x": "M- series"
+  },
+  {
+   "g": "ꕑ",
+   "a": "ne",
+   "x": "N- series"
+  },
+  {
+   "g": "ꕒ",
+   "a": "ni",
+   "x": "N- series"
+  },
+  {
+   "g": "ꕓ",
+   "a": "na",
+   "x": "N- series"
+  },
+  {
+   "g": "ꕔ",
+   "a": "no",
+   "x": "N- series"
+  },
+  {
+   "g": "ꕕ",
+   "a": "nu",
+   "x": "N- series"
+  },
+  {
+   "g": "ꕚ",
+   "a": "se",
+   "x": "S- series"
+  },
+  {
+   "g": "ꕛ",
+   "a": "si",
+   "x": "S- series"
+  },
+  {
+   "g": "ꕜ",
+   "a": "sa",
+   "x": "S- series"
+  },
+  {
+   "g": "ꕝ",
+   "a": "so",
+   "x": "S- series"
+  },
+  {
+   "g": "ꕞ",
+   "a": "su",
+   "x": "S- series"
+  },
+  {
+   "g": "ꕪ",
+   "a": "ke",
+   "x": "K- series"
+  },
+  {
+   "g": "ꕫ",
+   "a": "ki",
+   "x": "K- series"
+  },
+  {
+   "g": "ꕬ",
+   "a": "ka",
+   "x": "K- series"
+  },
+  {
+   "g": "ꕭ",
+   "a": "ko",
+   "x": "K- series"
+  },
+  {
+   "g": "ꕮ",
+   "a": "ku",
+   "x": "K- series"
+  },
+  {
+   "g": "ꕶ",
+   "a": "fe",
+   "x": "F- series"
+  },
+  {
+   "g": "ꕷ",
+   "a": "fi",
+   "x": "F- series"
+  },
+  {
+   "g": "ꕸ",
+   "a": "fa",
+   "x": "F- series"
+  },
+  {
+   "g": "ꕹ",
+   "a": "fo",
+   "x": "F- series"
+  },
+  {
+   "g": "ꕺ",
+   "a": "fu",
+   "x": "F- series"
+  }
+ ],
+ "yi": [
+  {
+   "g": "ꀀ",
+   "a": "it",
+   "x": "i- vowel"
+  },
+  {
+   "g": "ꀁ",
+   "a": "ix",
+   "x": "i- vowel"
+  },
+  {
+   "g": "ꀂ",
+   "a": "i",
+   "x": "i- vowel"
+  },
+  {
+   "g": "ꀃ",
+   "a": "ip",
+   "x": "i- vowel"
+  },
+  {
+   "g": "ꀄ",
+   "a": "iet",
+   "x": "ie- vowel"
+  },
+  {
+   "g": "ꀅ",
+   "a": "iex",
+   "x": "ie- vowel"
+  },
+  {
+   "g": "ꀆ",
+   "a": "ie",
+   "x": "ie- vowel"
+  },
+  {
+   "g": "ꀇ",
+   "a": "iep",
+   "x": "ie- vowel"
+  },
+  {
+   "g": "ꀈ",
+   "a": "at",
+   "x": "a- vowel"
+  },
+  {
+   "g": "ꀉ",
+   "a": "ax",
+   "x": "a- vowel"
+  },
+  {
+   "g": "ꀊ",
+   "a": "a",
+   "x": "a- vowel"
+  },
+  {
+   "g": "ꀋ",
+   "a": "ap",
+   "x": "a- vowel"
+  },
+  {
+   "g": "ꀌ",
+   "a": "uot",
+   "x": "uo- vowel"
+  },
+  {
+   "g": "ꀍ",
+   "a": "uox",
+   "x": "uo- vowel"
+  },
+  {
+   "g": "ꀎ",
+   "a": "uo",
+   "x": "uo- vowel"
+  },
+  {
+   "g": "ꀏ",
+   "a": "uop",
+   "x": "uo- vowel"
+  },
+  {
+   "g": "ꀐ",
+   "a": "ot",
+   "x": "o- vowel"
+  },
+  {
+   "g": "ꀑ",
+   "a": "ox",
+   "x": "o- vowel"
+  },
+  {
+   "g": "ꀒ",
+   "a": "o",
+   "x": "o- vowel"
+  },
+  {
+   "g": "ꀓ",
+   "a": "op",
+   "x": "o- vowel"
+  },
+  {
+   "g": "ꀖ",
+   "a": "bit",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀗ",
+   "a": "bix",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀘ",
+   "a": "bi",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀙ",
+   "a": "bip",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀚ",
+   "a": "biet",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀜ",
+   "a": "bie",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀞ",
+   "a": "bat",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀠ",
+   "a": "ba",
+   "x": "b- series"
+  },
+  {
+   "g": "ꀤ",
+   "a": "bbit",
+   "x": "bb- series"
+  },
+  {
+   "g": "ꀦ",
+   "a": "bbi",
+   "x": "bb- series"
+  },
+  {
+   "g": "ꀨ",
+   "a": "bbiet",
+   "x": "bb- series"
+  },
+  {
+   "g": "ꀪ",
+   "a": "bbie",
+   "x": "bb- series"
+  },
+  {
+   "g": "ꀬ",
+   "a": "bbat",
+   "x": "bb- series"
+  },
+  {
+   "g": "ꀮ",
+   "a": "bba",
+   "x": "bb- series"
+  },
+  {
+   "g": "ꂵ",
+   "a": "mit",
+   "x": "m- series"
+  },
+  {
+   "g": "ꂷ",
+   "a": "mi",
+   "x": "m- series"
+  },
+  {
+   "g": "ꂸ",
+   "a": "mip",
+   "x": "m- series"
+  },
+  {
+   "g": "ꂼ",
+   "a": "mie",
+   "x": "m- series"
+  },
+  {
+   "g": "ꂾ",
+   "a": "mat",
+   "x": "m- series"
+  },
+  {
+   "g": "ꃀ",
+   "a": "ma",
+   "x": "m- series"
+  },
+  {
+   "g": "ꃅ",
+   "a": "muot",
+   "x": "m- series"
+  },
+  {
+   "g": "ꃇ",
+   "a": "muo",
+   "x": "m- series"
+  },
+  {
+   "g": "ꆀ",
+   "a": "nit",
+   "x": "n- series"
+  },
+  {
+   "g": "ꆂ",
+   "a": "ni",
+   "x": "n- series"
+  },
+  {
+   "g": "ꆄ",
+   "a": "niet",
+   "x": "n- series"
+  },
+  {
+   "g": "ꆈ",
+   "a": "nuot",
+   "x": "n- series"
+  },
+  {
+   "g": "ꆊ",
+   "a": "nuo",
+   "x": "n- series"
+  },
+  {
+   "g": "ꆺ",
+   "a": "lit",
+   "x": "l- series"
+  },
+  {
+   "g": "ꆼ",
+   "a": "li",
+   "x": "l- series"
+  },
+  {
+   "g": "ꆾ",
+   "a": "lip",
+   "x": "l- series"
+  },
+  {
+   "g": "ꇂ",
+   "a": "lie",
+   "x": "l- series"
+  },
+  {
+   "g": "ꇄ",
+   "a": "lat",
+   "x": "l- series"
+  },
+  {
+   "g": "ꇆ",
+   "a": "la",
+   "x": "l- series"
+  },
+  {
+   "g": "ꌌ",
+   "a": "sit",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌎ",
+   "a": "si",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌐ",
+   "a": "sip",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌒ",
+   "a": "siet",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌖ",
+   "a": "sat",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌘ",
+   "a": "sa",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌜ",
+   "a": "suot",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌞ",
+   "a": "suo",
+   "x": "s- series"
+  },
+  {
+   "g": "ꌠ",
+   "a": "shut",
+   "x": "sh- series"
+  },
+  {
+   "g": "ꌤ",
+   "a": "shi",
+   "x": "sh- series"
+  },
+  {
+   "g": "ꌦ",
+   "a": "ship",
+   "x": "sh- series"
+  },
+  {
+   "g": "ꌪ",
+   "a": "she",
+   "x": "sh- series"
+  },
+  {
+   "g": "ꌬ",
+   "a": "shat",
+   "x": "sh- series"
+  },
+  {
+   "g": "ꌮ",
+   "a": "sha",
+   "x": "sh- series"
+  },
+  {
+   "g": "ꄀ",
+   "a": "dit",
+   "x": "d- series"
+  },
+  {
+   "g": "ꄂ",
+   "a": "di",
+   "x": "d- series"
+  },
+  {
+   "g": "ꄄ",
+   "a": "dip",
+   "x": "d- series"
+  },
+  {
+   "g": "ꄆ",
+   "a": "diet",
+   "x": "d- series"
+  },
+  {
+   "g": "ꄊ",
+   "a": "dat",
+   "x": "d- series"
+  },
+  {
+   "g": "ꄌ",
+   "a": "da",
+   "x": "d- series"
+  },
+  {
+   "g": "ꇴ",
+   "a": "git",
+   "x": "g- series"
+  },
+  {
+   "g": "ꇶ",
+   "a": "gi",
+   "x": "g- series"
+  },
+  {
+   "g": "ꇸ",
+   "a": "gip",
+   "x": "g- series"
+  },
+  {
+   "g": "ꈀ",
+   "a": "gat",
+   "x": "g- series"
+  },
+  {
+   "g": "ꈂ",
+   "a": "ga",
+   "x": "g- series"
+  },
+  {
+   "g": "ꉀ",
+   "a": "hit",
+   "x": "h- series"
+  },
+  {
+   "g": "ꉂ",
+   "a": "hi",
+   "x": "h- series"
+  },
+  {
+   "g": "ꉄ",
+   "a": "hip",
+   "x": "h- series"
+  },
+  {
+   "g": "ꉌ",
+   "a": "hat",
+   "x": "h- series"
+  },
+  {
+   "g": "ꉎ",
+   "a": "ha",
+   "x": "h- series"
+  },
+  {
+   "g": "ꊈ",
+   "a": "wit",
+   "x": "w- series"
+  },
+  {
+   "g": "ꊊ",
+   "a": "wi",
+   "x": "w- series"
+  },
+  {
+   "g": "ꊌ",
+   "a": "wip",
+   "x": "w- series"
+  }
+ ],
+ "futhark": [
+  {
+   "g": "ᚠ",
+   "a": "Fehu · F",
+   "x": "Wealth, cattle (\"abundance\"). Moveable wealth — the herd, not the land. First rune: all journeys begin with resources gathered."
+  },
+  {
+   "g": "ᚢ",
+   "a": "Uruz · U",
+   "x": "Aurochs, strength (\"primal force\"). The wild ox, untameable. Raw creative power before it takes shape."
+  },
+  {
+   "g": "ᚦ",
+   "a": "Þurisaz · Th",
+   "x": "Thorn, giant (\"reactive force\"). Thor's rune. The thorn that protects and the giant that threatens — defense through destruction."
+  },
+  {
+   "g": "ᚨ",
+   "a": "Ansuz · A",
+   "x": "God, mouth (\"divine breath\"). Odin's rune. The gift of speech, consciousness, and poetic inspiration — önd, the breath of life."
+  },
+  {
+   "g": "ᚱ",
+   "a": "Raidho · R",
+   "x": "Ride, journey (\"right action\"). The cosmic order of movement. Not just travel — the rhythm of ritual, the wheel of seasons."
+  },
+  {
+   "g": "ᚲ",
+   "a": "Kenaz · K",
+   "x": "Torch, knowledge (\"illumination\"). The controlled flame — craft, skill, and the fire of understanding passed between generations."
+  },
+  {
+   "g": "ᚷ",
+   "a": "Gebo · G",
+   "x": "Gift, partnership (\"sacred exchange\"). The X of equal exchange. A gift demands a gift — the bond between giver and receiver creates obligation."
+  },
+  {
+   "g": "ᚹ",
+   "a": "Wunjo · W",
+   "x": "Joy, harmony (\"fulfillment\"). Clan-joy, the happiness of belonging. Freyja's aett ends where it aimed: contentment through connection."
+  },
+  {
+   "g": "ᚺ",
+   "a": "Hagalaz · H",
+   "x": "Hail, disruption (\"necessary destruction\"). The seed within the hailstone. What shatters the harvest also waters the next planting."
+  },
+  {
+   "g": "ᚾ",
+   "a": "Nauthiz · N",
+   "x": "Need, constraint (\"friction as teacher\"). The need-fire lit by friction. Constraint creates innovation — the bow-drill that starts the flame."
+  },
+  {
+   "g": "ᛁ",
+   "a": "Isa · I",
+   "x": "Ice, stillness (\"crystallized waiting\"). The bridge of ice that spans the abyss. Perfect stillness. Not death — preservation."
+  },
+  {
+   "g": "ᛃ",
+   "a": "Jera · J",
+   "x": "Year, harvest (\"earned reward\"). The year's turning. Results come only after the full cycle — no shortcut through winter."
+  },
+  {
+   "g": "ᛇ",
+   "a": "Eihwaz · Ei",
+   "x": "Yew, endurance (\"axis between worlds\"). The yew tree — toxic, evergreen, impossibly long-lived. Yggdrasil's cousin. The backbone of the rune row."
+  },
+  {
+   "g": "ᛈ",
+   "a": "Perthro · P",
+   "x": "Mystery, lot-cup (\"hidden pattern\"). The dice cup, the well of Wyrd. What emerges was always there — you simply couldn't see it yet."
+  },
+  {
+   "g": "ᛉ",
+   "a": "Algiz · Z",
+   "x": "Elk-sedge, protection (\"warding\"). The splayed hand, the elk's antler, the sedge that cuts. Protection through awareness, not walls."
+  },
+  {
+   "g": "ᛊ",
+   "a": "Sowilo · S",
+   "x": "Sun, victory (\"guiding light\"). The sun that always returns. Will-force and clarity. Heimdall's aett ends with the light that reveals truth."
+  },
+  {
+   "g": "ᛏ",
+   "a": "Tiwaz · T",
+   "x": "Tyr, justice (\"sacrifice for order\"). Tyr placed his hand in Fenrir's mouth knowing the cost. Honor is measured by what you lose to keep it."
+  },
+  {
+   "g": "ᛒ",
+   "a": "Berkano · B",
+   "x": "Birch, renewal (\"new growth\"). First tree to leaf after winter. The birch rod that purifies. Beginnings rooted in the old soil."
+  },
+  {
+   "g": "ᛖ",
+   "a": "Ehwaz · E",
+   "x": "Horse, partnership (\"trust in motion\"). Horse and rider as one mind. Not ownership — the bond between equals moving toward a shared destination."
+  },
+  {
+   "g": "ᛗ",
+   "a": "Mannaz · M",
+   "x": "Human, self (\"collective humanity\"). Ask and Embla — the first humans. Not the individual ego but the shared inheritance of consciousness."
+  },
+  {
+   "g": "ᛚ",
+   "a": "Laguz · L",
+   "x": "Water, flow (\"intuitive depth\"). The lake, the leek, the life-force. What moves beneath the surface. Trust the current."
+  },
+  {
+   "g": "ᛜ",
+   "a": "Ingwaz · Ng",
+   "x": "Ing, fertility (\"gestation\"). The seed buried in earth. Ing — the god who departed across the waves. Potential held in silence."
+  },
+  {
+   "g": "ᛞ",
+   "a": "Dagaz · D",
+   "x": "Day, breakthrough (\"transformation\"). The butterfly rune — the hour between night and dawn. Not gradual change but sudden clarity."
+  },
+  {
+   "g": "ᛟ",
+   "a": "Othala · O",
+   "x": "Heritage, ancestral home (\"sacred enclosure\"). The inherited land, the family seat. Where you came from defines where you can go. The final rune: home."
+  }
+ ],
+ "asl": [
+  {
+   "g": "A",
+   "a": "Fist, thumb rests on side",
+   "x": "Make a fist. Thumb sits alongside index finger, not tucked under or on top."
+  },
+  {
+   "g": "B",
+   "a": "Flat hand up, thumb tucked across palm",
+   "x": "Fingers straight up, pressed together. Thumb folds across the palm at the base of the fingers."
+  },
+  {
+   "g": "C",
+   "a": "Curved hand, like holding a can",
+   "x": "Fingers and thumb curve to form a C shape. Think of gripping a soda can."
+  },
+  {
+   "g": "D",
+   "a": "Index up, others touch thumb in circle",
+   "x": "Index finger points straight up. Middle, ring, and pinky curl down to touch the thumb tip, forming a circle."
+  },
+  {
+   "g": "E",
+   "a": "Fingers curled, thumb tucked under",
+   "x": "All four fingers curl down. Thumb tucks underneath the fingertips."
+  },
+  {
+   "g": "F",
+   "a": "Thumb + index circle, 3 fingers up",
+   "x": "Thumb and index finger touch to form a circle (like OK). Middle, ring, and pinky extend upward."
+  },
+  {
+   "g": "G",
+   "a": "Index + thumb point sideways",
+   "x": "Index finger and thumb extend horizontally, parallel to each other, pointing left. Other fingers curled."
+  },
+  {
+   "g": "H",
+   "a": "Index + middle point sideways",
+   "x": "Index and middle finger extend sideways together, horizontal. Thumb may rest on curled ring finger."
+  },
+  {
+   "g": "I",
+   "a": "Pinky up, fist closed",
+   "x": "Make a fist. Extend only the pinky finger straight up."
+  },
+  {
+   "g": "J",
+   "a": "Pinky up, trace a J in the air",
+   "x": "Start with I handshape (pinky up), then draw a J in the air by sweeping the pinky down and curving it toward you. One of two motion letters."
+  },
+  {
+   "g": "K",
+   "a": "Index up, middle angled out, thumb between",
+   "x": "Index points up. Middle finger angles forward. Thumb presses between index and middle at their base."
+  },
+  {
+   "g": "L",
+   "a": "Index up, thumb out to side, making L",
+   "x": "Index points up, thumb extends perpendicular to the side. Other fingers curl in. Literally looks like the letter L."
+  },
+  {
+   "g": "M",
+   "a": "Three fingers over thumb in fist",
+   "x": "Tuck thumb under index, middle, and ring fingers. Pinky and thumb are hidden under three fingers."
+  },
+  {
+   "g": "N",
+   "a": "Two fingers over thumb in fist",
+   "x": "Tuck thumb under index and middle fingers only. Ring and pinky curl beside them."
+  },
+  {
+   "g": "O",
+   "a": "All fingertips touch thumb, forming O",
+   "x": "All four fingertips curl down to meet the thumb tip, creating an O shape."
+  },
+  {
+   "g": "P",
+   "a": "Like K but pointing downward",
+   "x": "Same handshape as K (index up, middle angled, thumb between) but the whole wrist drops so fingers point down."
+  },
+  {
+   "g": "Q",
+   "a": "Like G but pointing downward",
+   "x": "Same as G (index + thumb extended parallel) but wrist drops so they point down."
+  },
+  {
+   "g": "R",
+   "a": "Index + middle crossed",
+   "x": "Cross your middle finger over your index finger. Other fingers curl in. Thumb holds ring finger."
+  },
+  {
+   "g": "S",
+   "a": "Fist, thumb over fingers",
+   "x": "Make a fist with thumb crossing over the front of the curled fingers (not beside them like A)."
+  },
+  {
+   "g": "T",
+   "a": "Thumb tucked between index and middle",
+   "x": "Make a fist. Slide your thumb between your index and middle fingers so the thumb tip peeks out."
+  },
+  {
+   "g": "U",
+   "a": "Index + middle up together",
+   "x": "Index and middle fingers point straight up, pressed together. Other fingers curl, thumb holds them."
+  },
+  {
+   "g": "V",
+   "a": "Index + middle up, spread apart (peace sign)",
+   "x": "Same as U but with fingers spread into a V. The classic peace/victory sign."
+  },
+  {
+   "g": "W",
+   "a": "Index + middle + ring up, spread",
+   "x": "Three fingers (index, middle, ring) point up and spread apart. Pinky curls down, thumb holds it."
+  },
+  {
+   "g": "X",
+   "a": "Index finger hooked/bent",
+   "x": "Extend index finger and bend it into a hook at the middle joint. Other fingers curl in."
+  },
+  {
+   "g": "Y",
+   "a": "Thumb + pinky out (hang loose)",
+   "x": "Extend thumb and pinky. Curl index, middle, and ring fingers. The \"hang loose\" / shaka sign."
+  },
+  {
+   "g": "Z",
+   "a": "Index traces Z in the air",
+   "x": "Point index finger forward and draw a Z shape in the air. The other motion letter alongside J."
+  }
+ ],
+ "circular": [
+  {
+   "g": "What are the 6 base glyphs in Nomai writing?",
+   "a": "Line, Bend, Square, Pentagon, Hexagon, Octagon. These combine in pairs to form letters.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "How does Nomai encoding work? (Procedure)",
+   "a": "Message → Unicode to Integer → 2D Glyph Grid → Parametric Spiral Curve → Transform Glyphs to Spiral Space → Draw Connection Lines → Final Spiral",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "What makes Nomai spirals deterministic?",
+   "a": "Same message always produces identical spiral. The encoding is mathematical and procedural—no variation or ambiguity. The algorithm is public.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "How do Nomai represent vowels?",
+   "a": "Vowels attach to consonants on word dots. Reading order depends on consonant type: consonants start top row; vowels start left column. Double vowels create connected glyphs.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "What does Nomai handwriting variation reveal?",
+   "a": "Curve precision = author's mental clarity/agitation. Messy spirals reveal emotional content. Different authors' handwriting is visually distinguishable.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "Why are spirals significant to Nomai culture?",
+   "a": "Spirals represent growth, recursion, and the infinite. They are fractal—self-similar at every scale. Fits a civilization pursuing knowledge of the cosmos.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "How does Nomai show collaborative authorship?",
+   "a": "Different spirals branch from a common root. Each branch represents a different individual's contribution. Authorship is impossible to hide—it's visually explicit.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "What is the handwriting mode?",
+   "a": "Configurable \"messiness\" parameter (0=computer clean, 0.5=clean handwriting, 1.0=messy, 2.0=child's writing). Adds controlled randomness to simulate author variation.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "Where can you encode Nomai spirals?",
+   "a": "nomai-writing.com (web encoder), ow-written-nomai-lang (GitHub Java), NomaiText.jl (Julia). All support arbitrary Unicode.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "What philosophical truth does Nomai encode?",
+   "a": "Deterministic truth. A message, once encoded, is permanently fixed. The same content always produces the same spiral. Meaning is invariant and verifiable.",
+   "x": "nomai",
+   "q": true
+  },
+  {
+   "g": "What are the 4 base consonant shapes in Gallifreyan?",
+   "a": "Ω (curved double), O (circle), ⌢ (curved single), ⊖ (circle + line). Each shape represents a set of consonants, differentiated by dots/lines.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "How do consonant marks work?",
+   "a": "Dots (●, ●●, ●●●) or lines (—, ——, ———) are added to the base shape to specify which letter within that shape's set. E.g., B vs. CH vs. D vs. ND",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "How are vowels handled in Gallifreyan?",
+   "a": "Each vowel (A, E, I, O, U) has a unique symbol. Vowels can \"attach\" to consonants (occludes shape) or float independently in word circle. Optional: line across vowel moves it before prior letter.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "What is the reading direction in Gallifreyan?",
+   "a": "Counter-clockwise from bottom of the word circle. Multiple words nest in a sentence circle. Sentences can chain in any arrangement: circular, linear, or branching.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "What is the fundamental Gallifreyan design principle?",
+   "a": "Context-flexible. \"It's okay to bend or break the rules if doing so makes sense in context.\" Correctness = readability. Rules are guides, not laws.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "How do numbers work in Gallifreyan?",
+   "a": "Concentric rings: each ring = one digit. Each line adds 1, each circle adds 5 (1 circle + 2 lines = 7). Decimal point = thicker line. Line through center = negative.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "What advanced technique stacks consonants?",
+   "a": "Consecutive consonants of the same shape can stack with increasing thickness. S, T, R (all ⌢) stack as thin/medium/thick to show reading order.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "How can long words be nested?",
+   "a": "Smaller word/sentence circle in center of existing one. Nested texts read outer to inner, allowing very long messages in compact form.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "What is the START HERE symbol?",
+   "a": "Optional marker showing readers where to begin. Direction indicated by filled dot position. Useful for writing on surfaces that can rotate.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "What defines Gallifreyan mastery?",
+   "a": "Developing personal artistic style while maintaining legibility. Different artists produce wildly different aesthetics for identical content. Rules are tools for achieving clarity.",
+   "x": "gallifrey",
+   "q": true
+  },
+  {
+   "g": "Nomai vs Gallifreyan: Which is deterministic?",
+   "a": "Nomai is deterministic—same message always = same spiral. Gallifreyan is context-flexible—same message can be written many ways. One says truth is invariant; other says truth is interpretation.",
+   "x": "both",
+   "q": true
+  },
+  {
+   "g": "Which system emphasizes algorithm and which emphasizes art?",
+   "a": "Nomai = algorithmic, procedural, verifiable. Gallifreyan = artistic, flexible, expressive. Nomai suits scientists; Gallifreyan suits artists.",
+   "x": "both",
+   "q": true
+  },
+  {
+   "g": "How do collaborative contributions appear in each system?",
+   "a": "Nomai: separate spiral branches from common root (authorship explicit). Gallifreyan: interlocked word circles (authorship implicit in style).",
+   "x": "both",
+   "q": true
+  },
+  {
+   "g": "Nomai uses spirals; Gallifreyan uses circles. Why?",
+   "a": "Nomai spirals = growth, recursion, infinity, fractals. Gallifreyan circles = complete, timeless, cyclical. Forms reflect civilization philosophy.",
+   "x": "both",
+   "q": true
+  },
+  {
+   "g": "Which system is better for preserving exact meaning?",
+   "a": "Nomai. Deterministic encoding means meaning cannot be misinterpreted. Gallifreyan prioritizes legibility over uniqueness—multiple encodings possible.",
+   "x": "both",
+   "q": true
+  }
+ ],
+ "mandarin": [
+  {
+   "g": "的",
+   "a": "de · possessive particle",
+   "x": ""
+  },
+  {
+   "g": "一",
+   "a": "yī · one",
+   "x": ""
+  },
+  {
+   "g": "是",
+   "a": "shì · to be",
+   "x": ""
+  },
+  {
+   "g": "在",
+   "a": "zài · at/exist",
+   "x": ""
+  },
+  {
+   "g": "不",
+   "a": "bù · not",
+   "x": ""
+  },
+  {
+   "g": "了",
+   "a": "le · perfective particle",
+   "x": ""
+  },
+  {
+   "g": "有",
+   "a": "yǒu · have",
+   "x": ""
+  },
+  {
+   "g": "人",
+   "a": "rén · person",
+   "x": ""
+  },
+  {
+   "g": "这",
+   "a": "zhè · this",
+   "x": ""
+  },
+  {
+   "g": "中",
+   "a": "zhōng · middle/China",
+   "x": ""
+  },
+  {
+   "g": "大",
+   "a": "dà · big",
+   "x": ""
+  },
+  {
+   "g": "为",
+   "a": "wèi · for/because",
+   "x": ""
+  },
+  {
+   "g": "上",
+   "a": "shàng · up",
+   "x": ""
+  },
+  {
+   "g": "个",
+   "a": "ge · measure word",
+   "x": ""
+  },
+  {
+   "g": "国",
+   "a": "guó · country",
+   "x": ""
+  },
+  {
+   "g": "我",
+   "a": "wǒ · I/me",
+   "x": ""
+  },
+  {
+   "g": "以",
+   "a": "yǐ · use/with",
+   "x": ""
+  },
+  {
+   "g": "要",
+   "a": "yào · want/need",
+   "x": ""
+  },
+  {
+   "g": "他",
+   "a": "tā · he/him",
+   "x": ""
+  },
+  {
+   "g": "也",
+   "a": "yě · also",
+   "x": ""
+  }
+ ],
+ "kanji": [
+  {
+   "g": "一",
+   "a": "one",
+   "x": "on: ichi · kun: hito"
+  },
+  {
+   "g": "二",
+   "a": "two",
+   "x": "on: ni · kun: futa"
+  },
+  {
+   "g": "三",
+   "a": "three",
+   "x": "on: san · kun: mi"
+  },
+  {
+   "g": "日",
+   "a": "day/sun",
+   "x": "on: nichi · kun: hi"
+  },
+  {
+   "g": "月",
+   "a": "month/moon",
+   "x": "on: getsu · kun: tsuki"
+  },
+  {
+   "g": "年",
+   "a": "year",
+   "x": "on: nen · kun: toshi"
+  },
+  {
+   "g": "人",
+   "a": "person",
+   "x": "on: jin · kun: hito"
+  },
+  {
+   "g": "女",
+   "a": "woman",
+   "x": "on: jo · kun: onna"
+  },
+  {
+   "g": "男",
+   "a": "man",
+   "x": "on: dan · kun: otoko"
+  },
+  {
+   "g": "子",
+   "a": "child",
+   "x": "on: shi · kun: ko"
+  }
+ ],
+ "egyptian": [
+  {
+   "g": "𓅿",
+   "a": "ꜣ · aleph (glottal stop)",
+   "x": ""
+  },
+  {
+   "g": "𓇌",
+   "a": "j · reed (y sound)",
+   "x": ""
+  },
+  {
+   "g": "𓁐",
+   "a": "ꜥ · arm",
+   "x": ""
+  },
+  {
+   "g": "𓆑",
+   "a": "w · quail chick",
+   "x": ""
+  },
+  {
+   "g": "𓃀",
+   "a": "b · foot",
+   "x": ""
+  },
+  {
+   "g": "𓆔",
+   "a": "p · stool",
+   "x": ""
+  },
+  {
+   "g": "𓎡",
+   "a": "f · horned viper",
+   "x": ""
+  },
+  {
+   "g": "𓐁",
+   "a": "m · owl",
+   "x": ""
+  },
+  {
+   "g": "𓎼",
+   "a": "n · water",
+   "x": ""
+  },
+  {
+   "g": "𓅬",
+   "a": "r · mouth",
+   "x": ""
+  }
+ ],
+ "zh_arx": [
+  {
+   "g": "节点",
+   "a": "jié diǎn · Node",
+   "x": ""
+  },
+  {
+   "g": "连接",
+   "a": "lián jiē · Connection",
+   "x": "节点间的连接线（connection lines）"
+  },
+  {
+   "g": "编码",
+   "a": "biān mǎ · Encoding",
+   "x": "nD 编码、拓扑编码"
+  },
+  {
+   "g": "数据",
+   "a": "shù jù · Data",
+   "x": "数据流、数据位"
+  },
+  {
+   "g": "拓扑",
+   "a": "tuò pū · Topology",
+   "x": "网络拓扑、拓扑特征"
+  },
+  {
+   "g": "同步",
+   "a": "tóng bù · Sync / Synchronize",
+   "x": "模拟同步、节点同步"
+  },
+  {
+   "g": "流",
+   "a": "liú · Flow",
+   "x": "数据流"
+  },
+  {
+   "g": "地理",
+   "a": "dì lǐ · Geography",
+   "x": "地理位置"
+  },
+  {
+   "g": "延迟",
+   "a": "yán chí · Latency / Delay",
+   "x": "节点间延迟、网络延迟"
+  },
+  {
+   "g": "镜像",
+   "a": "jìng xiàng · Mirror",
+   "x": "备份节点、mirror node"
+  },
+  {
+   "g": "贝蒂数",
+   "a": "bèi dì shù · Betti number",
+   "x": "β₀, β₁, β₂"
+  },
+  {
+   "g": "环",
+   "a": "huán · Loop / Cycle",
+   "x": "拓扑环（H₁ 的几何意义）"
+  },
+  {
+   "g": "特征",
+   "a": "tè zhēng · Feature",
+   "x": "拓扑特征、持久特征"
+  },
+  {
+   "g": "持久度",
+   "a": "chí jiǔ dù · Persistence",
+   "x": "持久性、生命周期"
+  },
+  {
+   "g": "错误",
+   "a": "cuò wù · Error",
+   "x": "错误率、错误检测"
+  },
+  {
+   "g": "纠正",
+   "a": "jiū zhèng · Correct / Fix",
+   "x": "错误纠正、自动纠正"
+  },
+  {
+   "g": "校验",
+   "a": "xiào yàn · Checksum / Verify",
+   "x": "校验位"
+  },
+  {
+   "g": "冗余",
+   "a": "rǒng yú · Redundancy",
+   "x": "ECC 冗余"
+  },
+  {
+   "g": "显示",
+   "a": "xiǎn shì · Show / Display",
+   "x": "显示编码"
+  },
+  {
+   "g": "隐藏",
+   "a": "yǐn cáng · Hide",
+   "x": "隐藏编码"
+  },
+  {
+   "g": "计算",
+   "a": "jì suàn · Calculate / Compute",
+   "x": "计算延迟、计算特征"
+  },
+  {
+   "g": "生成",
+   "a": "shēng chéng · Generate",
+   "x": "生成ECC、生成编码"
+  },
+  {
+   "g": "进度",
+   "a": "jìn dù · Progress",
+   "x": "同步进度"
+  },
+  {
+   "g": "基金会",
+   "a": "jī jīn huì · Foundation",
+   "x": "ARX 基金会"
+  },
+  {
+   "g": "锻造所",
+   "a": "duàn zào suǒ · Forge",
+   "x": "Forgejo / forge.arx.foundation"
+  },
+  {
+   "g": "分布式",
+   "a": "fēn bù shì · Distributed",
+   "x": "分布式节点"
+  },
+  {
+   "g": "名称",
+   "a": "míng chèn · Name",
+   "x": "节点名称"
+  },
+  {
+   "g": "坐标",
+   "a": "zuò biāo · Coordinate",
+   "x": "节点坐标"
+  },
+  {
+   "g": "颜色",
+   "a": "yán sè · Color",
+   "x": "节点颜色"
+  },
+  {
+   "g": "角色",
+   "a": "jué sè · Role",
+   "x": "Primary vs Secondary"
+  },
+  {
+   "g": "文本",
+   "a": "wén běn · Text",
+   "x": "输入文本"
+  },
+  {
+   "g": "复形",
+   "a": "fù xíng · Complex",
+   "x": "高维拓扑构造"
+  }
+ ],
+ "zh_haptic": [
+  {
+   "g": "触觉",
+   "a": "chù jué · Haptic",
+   "x": "SCRIM 触觉协议、触觉反馈"
+  },
+  {
+   "g": "协议",
+   "a": "xié yì · Protocol",
+   "x": "SCRIM 触觉协议、4D 协议可视化"
+  },
+  {
+   "g": "反馈",
+   "a": "fǎn kuì · Feedback",
+   "x": "LRA 反馈、触觉反馈、用户反馈"
+  },
+  {
+   "g": "编码",
+   "a": "biān mǎ · Encoding",
+   "x": "4D 编码、编码文本、编码为盲文"
+  },
+  {
+   "g": "压力",
+   "a": "yā lì · Pressure",
+   "x": "压力传感器、压力映射、压力信息、模拟压力"
+  },
+  {
+   "g": "传感器",
+   "a": "chuán gǎn qì · Sensor",
+   "x": "压力传感器、FSR 传感器"
+  },
+  {
+   "g": "引脚",
+   "a": "yǐn jiāo · Pin",
+   "x": "盲文引脚、GPIO 引脚"
+  },
+  {
+   "g": "驱动",
+   "a": "qū dòng · Drive / Actuate",
+   "x": "LRA 驱动、驱动参数、驱动电压、驱动信号"
+  },
+  {
+   "g": "振动",
+   "a": "zhèn dòng · Vibration",
+   "x": "LRA 振动、振动频率、振动反馈"
+  },
+  {
+   "g": "频率",
+   "a": "pín lǜ · Frequency",
+   "x": "基础频率、最终频率、LRA 频率、谐振频率"
+  },
+  {
+   "g": "振幅",
+   "a": "zhèn fú · Amplitude",
+   "x": "最大振幅、LRA 振幅"
+  },
+  {
+   "g": "电压",
+   "a": "diàn yā · Voltage",
+   "x": "驱动电压、STM32 电压"
+  },
+  {
+   "g": "占空比",
+   "a": "zhàn kōng bǐ · Duty Cycle",
+   "x": "PWM 占空比、占空比计算"
+  },
+  {
+   "g": "脉冲",
+   "a": "mài chōng · Pulse",
+   "x": "脉冲数、LRA 脉冲"
+  },
+  {
+   "g": "时间",
+   "a": "shí jiān · Time",
+   "x": "累积时间、持续时间、时间线"
+  },
+  {
+   "g": "持续",
+   "a": "chí xù · Duration / Sustain",
+   "x": "持续时间"
+  },
+  {
+   "g": "纹理",
+   "a": "wén lǐ · Texture",
+   "x": "选中纹理、纹理调制、纹理编码、纹理库"
+  },
+  {
+   "g": "光滑",
+   "a": "guāng huá · Smooth",
+   "x": "smooth 纹理模式"
+  },
+  {
+   "g": "粗糙",
+   "a": "cū cáo · Rough",
+   "x": "rough 纹理模式"
+  },
+  {
+   "g": "凹凸",
+   "a": "āo tū · Bumpy",
+   "x": "bumpy 纹理模式"
+  },
+  {
+   "g": "波纹",
+   "a": "bō wén · Rippled",
+   "x": "rippled 纹理模式"
+  },
+  {
+   "g": "盲文",
+   "a": "máng wén · Braille",
+   "x": "盲文点阵、盲文编码、编码为盲文"
+  },
+  {
+   "g": "点阵",
+   "a": "diǎn zhèn · Grid / Matrix",
+   "x": "盲文点阵、点阵映射、点阵状态"
+  },
+  {
+   "g": "位数",
+   "a": "wèi shù · Bit Count / Bits",
+   "x": "总位数、编码位数、信息位数"
+  },
+  {
+   "g": "二进制",
+   "a": "èr jìn zhì · Binary",
+   "x": "二进制编码、二进制表示"
+  },
+  {
+   "g": "计算",
+   "a": "jì suàn · Calculate",
+   "x": "计算 LRA 参数、计算延迟"
+  },
+  {
+   "g": "标准化",
+   "a": "biāo zhǔn huà · Normalize",
+   "x": "标准化压力值"
+  },
+  {
+   "g": "映射",
+   "a": "yìng shè · Map / Mapping",
+   "x": "压力映射、盲文映射"
+  },
+  {
+   "g": "调制",
+   "a": "tiáo zhì · Modulate",
+   "x": "频率调制、纹理调制、振幅调制"
+  },
+  {
+   "g": "谐振",
+   "a": "xié zhèn · Resonance",
+   "x": "谐振频率、谐振系数"
+  },
+  {
+   "g": "波形",
+   "a": "bō xíng · Waveform",
+   "x": "振动波形、信号波形"
+  },
+  {
+   "g": "强度",
+   "a": "qiáng dù · Intensity",
+   "x": "振动强度、信号强度"
+  },
+  {
+   "g": "播放",
+   "a": "bō fàng · Playback / Play",
+   "x": "自动播放、停止播放"
+  },
+  {
+   "g": "选择",
+   "a": "xuǎn zé · Select / Choose",
+   "x": "选中纹理、选中事件"
+  },
+  {
+   "g": "生成",
+   "a": "shēng chéng · Generate",
+   "x": "生成 4D 事件、生成事件流"
+  },
+  {
+   "g": "输入",
+   "a": "shū rù · Input",
+   "x": "输入文本、输入参数"
+  },
+  {
+   "g": "四维",
+   "a": "sì wéi · 4D / Four Dimensional",
+   "x": "4D 事件、4D 协议、四维事件流"
+  },
+  {
+   "g": "事件",
+   "a": "shì jiàn · Event",
+   "x": "当前事件、事件流、事件时间线、生成事件"
+  },
+  {
+   "g": "事件流",
+   "a": "shì jiàn liú · Event Stream",
+   "x": "四维事件流、事件流总结"
+  },
+  {
+   "g": "学习建议",
+   "a": "Study Tips · — 针对 SCRIM 项目",
+   "x": ""
+  },
+  {
+   "g": "快速索引",
+   "a": "Quick Reference · — 按笔画数",
+   "x": ""
+  }
+ ],
+ "zh_opto": [
+  {
+   "g": "波長",
+   "a": "bō cháng · Wavelength",
+   "x": "波長選擇、波長庫、不同波長→不同衍射角度"
+  },
+  {
+   "g": "衍射",
+   "a": "yǎn shè · Diffraction",
+   "x": "衍射角、衍射1階、衍射效率、衍射光線"
+  },
+  {
+   "g": "光栅",
+   "a": "guāng zhà · Grating",
+   "x": "丝印光栅、光栅周期、光栅變形、光栅參數"
+  },
+  {
+   "g": "散射",
+   "a": "sǎn shè · Scattering",
+   "x": "波長散射、光波散射、被動散射"
+  },
+  {
+   "g": "反射",
+   "a": "fǎn shè · Reflection",
+   "x": "反射率、反射光、IR 反射、光電反射"
+  },
+  {
+   "g": "干涉",
+   "a": "gān shè · Interference",
+   "x": "光干涉、干涉條紋（隱含：光栅工作原理）"
+  },
+  {
+   "g": "偏振",
+   "a": "piān zhèn · Polarization",
+   "x": "偏振光（用於高級光柵設計）"
+  },
+  {
+   "g": "透射",
+   "a": "tòu shè · Transmission",
+   "x": "透射率、光透射（對比反射）"
+  },
+  {
+   "g": "衰減",
+   "a": "shuāi jiǎn · Attenuation",
+   "x": "衰減因子、距離衰減"
+  },
+  {
+   "g": "折射",
+   "a": "zhé shè · Refraction",
+   "x": "折射率（丝印墨水 n=1.55）"
+  },
+  {
+   "g": "周期",
+   "a": "zhōu qī · Period",
+   "x": "光栅周期、周期變化、周期變形、光柵週期"
+  },
+  {
+   "g": "線寬",
+   "a": "xiàn kuān · Line Width",
+   "x": "光栅線寬（填充因子）"
+  },
+  {
+   "g": "深度",
+   "a": "shēn dù · Depth",
+   "x": "蝕刻深度、光栅深度"
+  },
+  {
+   "g": "折射率",
+   "a": "zhé shè lǜ · Refractive Index",
+   "x": "丝印材料折射率 n=1.55"
+  },
+  {
+   "g": "應變",
+   "a": "yìng zhāng · Strain",
+   "x": "應變百分比、應變計算、壓力應變耦合"
+  },
+  {
+   "g": "紅外",
+   "a": "hóng wài · Infrared",
+   "x": "IR 傳感、IR 光源、IR 反射、IR 傳感陣列"
+  },
+  {
+   "g": "傳感器",
+   "a": "chuán gǎn qì · Sensor",
+   "x": "IR 傳感器、光電傳感、傳感陣列、傳感輸出"
+  },
+  {
+   "g": "光電",
+   "a": "guāng diàn · Optoelectronic",
+   "x": "光電耦合、光電二極管、光電效應"
+  },
+  {
+   "g": "二極管",
+   "a": "èr jí guǎn · Diode",
+   "x": "光電二極管、二極管陣列"
+  },
+  {
+   "g": "陣列",
+   "a": "zhèn liè · Array",
+   "x": "傳感陣列、光電陣列、64 光電二極管"
+  },
+  {
+   "g": "耦合",
+   "a": "ǒu hé · Coupling",
+   "x": "光電耦合、壓力-光栅耦合、耦合機制"
+  },
+  {
+   "g": "反饋",
+   "a": "fǎn kuì · Feedback",
+   "x": "光電反饋、壓力反饋、閉迴路反饋"
+  },
+  {
+   "g": "變形",
+   "a": "biàn xíng · Deformation",
+   "x": "光栅變形、壓力變形、變形周期"
+  },
+  {
+   "g": "效率",
+   "a": "xiào lǜ · Efficiency",
+   "x": "衍射效率、光學效率、轉換效率"
+  },
+  {
+   "g": "圖像",
+   "a": "tú xiàng · Image",
+   "x": "IR 圖像、熱圖像、圖像輸出"
+  },
+  {
+   "g": "像素",
+   "a": "xiàng sù · Pixel",
+   "x": "IR 像素、像素索引、像素強度、像素輸出"
+  },
+  {
+   "g": "強度",
+   "a": "qiáng dù · Intensity",
+   "x": "光學強度、光強度、強度分佈、像素強度"
+  },
+  {
+   "g": "信號",
+   "a": "xìn hào · Signal",
+   "x": "光學信號、光電信號、信號處理"
+  },
+  {
+   "g": "計算",
+   "a": "jì suàn · Calculate",
+   "x": "計算衍射角、計算變形、計算圖像"
+  },
+  {
+   "g": "模擬",
+   "a": "mó nǐ · Simulate",
+   "x": "模擬壓力、模擬光學、模擬輸出"
+  },
+  {
+   "g": "分佈",
+   "a": "fēn bù · Distribution",
+   "x": "壓力分佈、光學分佈、強度分佈"
+  },
+  {
+   "g": "彈性",
+   "a": "tán xìng · Elasticity",
+   "x": "彈性變形、彈性係數、彈性恢復"
+  },
+  {
+   "g": "恢復",
+   "a": "huī fù · Recovery",
+   "x": "恢復時間、恢復過程"
+  },
+  {
+   "g": "響應",
+   "a": "xiǎng yìng · Response",
+   "x": "光電響應、傳感器響應、響應時間"
+  },
+  {
+   "g": "分辨率",
+   "a": "fēn biàn lǜ · Resolution",
+   "x": "光學分辨率、空間分辨率"
+  },
+  {
+   "g": "丝印",
+   "a": "sī yìn · Silkscreen",
+   "x": "丝印光栅、丝印材料、丝印墨水"
+  },
+  {
+   "g": "被動",
+   "a": "bèi dòng · Passive",
+   "x": "被動像素化、被動光柵、被動反射"
+  },
+  {
+   "g": "主動",
+   "a": "zhǔ dòng · Active",
+   "x": "主動驅動（對比 Phase 3 的被動）"
+  },
+  {
+   "g": "耗散",
+   "a": "hào sàn · Dissipation",
+   "x": "光學耗散、能量耗散"
+  },
+  {
+   "g": "統合",
+   "a": "tǒng hé · Unified / Integrated",
+   "x": "Phase 3-4 統合、統合可視化"
+  },
+  {
+   "g": "閉迴路",
+   "a": "bì huí lù · Closed-Loop",
+   "x": "閉迴路反饋系統"
+  },
+  {
+   "g": "調制",
+   "a": "tiáo zhì · Modulation",
+   "x": "光學調制、頻率調制（從 SCRIM Haptic 繼續）"
+  },
+  {
+   "g": "學習計劃",
+   "a": "Study Plan · — Phase 3-4 特定",
+   "x": ""
+  },
+  {
+   "g": "快速索引",
+   "a": "Quick Reference · — 按筆畫數",
+   "x": ""
+  }
+ ]
+}
