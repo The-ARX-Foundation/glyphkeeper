@@ -4,8 +4,10 @@ Study every Glyphkeeper script with [Anki](https://apps.ankiweb.net/), the free 
 
 ## Get the decks
 - **Everything:** [`decks/Glyphkeeper.apkg`](decks/Glyphkeeper.apkg) has 836 notes and 1,621 cards, in subdecks by script.
-- **One script:** each script has its own file in [`decks/`](decks/), e.g. `cherokee.apkg`, `kana.apkg`, `futhark.apkg`.
+- **One script:** each script has its own deck, e.g. [`cherokee.apkg`](https://github.com/The-ARX-Foundation/glyphkeeper/releases/latest/download/cherokee.apkg). Every script's deck is attached to the [latest release](https://github.com/The-ARX-Foundation/glyphkeeper/releases/latest) and is also in [`decks/`](decks/).
 - **Spreadsheet:** a `.csv` file sits next to each deck, if you'd rather import it into another flashcard app.
+
+Start with one script and import the full deck later. Cards share IDs, so Anki merges them without duplicates and keeps your progress.
 
 Open the `.apkg` in Anki (File → Import, or double-click it). On phones, use AnkiDroid or AnkiMobile and import from Files.
 
