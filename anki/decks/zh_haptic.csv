@@ -1,0 +1,42 @@
+glyph,answer,extra
+触觉,chù jué · Haptic,SCRIM 触觉协议、触觉反馈
+协议,xié yì · Protocol,SCRIM 触觉协议、4D 协议可视化
+反馈,fǎn kuì · Feedback,LRA 反馈、触觉反馈、用户反馈
+编码,biān mǎ · Encoding,4D 编码、编码文本、编码为盲文
+压力,yā lì · Pressure,压力传感器、压力映射、压力信息、模拟压力
+传感器,chuán gǎn qì · Sensor,压力传感器、FSR 传感器
+引脚,yǐn jiāo · Pin,盲文引脚、GPIO 引脚
+驱动,qū dòng · Drive / Actuate,LRA 驱动、驱动参数、驱动电压、驱动信号
+振动,zhèn dòng · Vibration,LRA 振动、振动频率、振动反馈
+频率,pín lǜ · Frequency,基础频率、最终频率、LRA 频率、谐振频率
+振幅,zhèn fú · Amplitude,最大振幅、LRA 振幅
+电压,diàn yā · Voltage,驱动电压、STM32 电压
+占空比,zhàn kōng bǐ · Duty Cycle,PWM 占空比、占空比计算
+脉冲,mài chōng · Pulse,脉冲数、LRA 脉冲
+时间,shí jiān · Time,累积时间、持续时间、时间线
+持续,chí xù · Duration / Sustain,持续时间
+纹理,wén lǐ · Texture,选中纹理、纹理调制、纹理编码、纹理库
+光滑,guāng huá · Smooth,smooth 纹理模式
+粗糙,cū cáo · Rough,rough 纹理模式
+凹凸,āo tū · Bumpy,bumpy 纹理模式
+波纹,bō wén · Rippled,rippled 纹理模式
+盲文,máng wén · Braille,盲文点阵、盲文编码、编码为盲文
+点阵,diǎn zhèn · Grid / Matrix,盲文点阵、点阵映射、点阵状态
+位数,wèi shù · Bit Count / Bits,总位数、编码位数、信息位数
+二进制,èr jìn zhì · Binary,二进制编码、二进制表示
+计算,jì suàn · Calculate,计算 LRA 参数、计算延迟
+标准化,biāo zhǔn huà · Normalize,标准化压力值
+映射,yìng shè · Map / Mapping,压力映射、盲文映射
+调制,tiáo zhì · Modulate,频率调制、纹理调制、振幅调制
+谐振,xié zhèn · Resonance,谐振频率、谐振系数
+波形,bō xíng · Waveform,振动波形、信号波形
+强度,qiáng dù · Intensity,振动强度、信号强度
+播放,bō fàng · Playback / Play,自动播放、停止播放
+选择,xuǎn zé · Select / Choose,选中纹理、选中事件
+生成,shēng chéng · Generate,生成 4D 事件、生成事件流
+输入,shū rù · Input,输入文本、输入参数
+四维,sì wéi · 4D / Four Dimensional,4D 事件、4D 协议、四维事件流
+事件,shì jiàn · Event,当前事件、事件流、事件时间线、生成事件
+事件流,shì jiàn liú · Event Stream,四维事件流、事件流总结
+学习建议,Study Tips · — 针对 SCRIM 项目,
+快速索引,Quick Reference · — 按笔画数,

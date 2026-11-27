@@ -1,0 +1,33 @@
+glyph,answer,extra
+节点,jié diǎn · Node,
+连接,lián jiē · Connection,节点间的连接线（connection lines）
+编码,biān mǎ · Encoding,nD 编码、拓扑编码
+数据,shù jù · Data,数据流、数据位
+拓扑,tuò pū · Topology,网络拓扑、拓扑特征
+同步,tóng bù · Sync / Synchronize,模拟同步、节点同步
+流,liú · Flow,数据流
+地理,dì lǐ · Geography,地理位置
+延迟,yán chí · Latency / Delay,节点间延迟、网络延迟
+镜像,jìng xiàng · Mirror,备份节点、mirror node
+贝蒂数,bèi dì shù · Betti number,"β₀, β₁, β₂"
+环,huán · Loop / Cycle,拓扑环（H₁ 的几何意义）
+特征,tè zhēng · Feature,拓扑特征、持久特征
+持久度,chí jiǔ dù · Persistence,持久性、生命周期
+错误,cuò wù · Error,错误率、错误检测
+纠正,jiū zhèng · Correct / Fix,错误纠正、自动纠正
+校验,xiào yàn · Checksum / Verify,校验位
+冗余,rǒng yú · Redundancy,ECC 冗余
+显示,xiǎn shì · Show / Display,显示编码
+隐藏,yǐn cáng · Hide,隐藏编码
+计算,jì suàn · Calculate / Compute,计算延迟、计算特征
+生成,shēng chéng · Generate,生成ECC、生成编码
+进度,jìn dù · Progress,同步进度
+基金会,jī jīn huì · Foundation,ARX 基金会
+锻造所,duàn zào suǒ · Forge,Forgejo / forge.arx.foundation
+分布式,fēn bù shì · Distributed,分布式节点
+名称,míng chèn · Name,节点名称
+坐标,zuò biāo · Coordinate,节点坐标
+颜色,yán sè · Color,节点颜色
+角色,jué sè · Role,Primary vs Secondary
+文本,wén běn · Text,输入文本
+复形,fù xíng · Complex,高维拓扑构造

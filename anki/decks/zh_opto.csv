@@ -1,0 +1,45 @@
+glyph,answer,extra
+波長,bō cháng · Wavelength,波長選擇、波長庫、不同波長→不同衍射角度
+衍射,yǎn shè · Diffraction,衍射角、衍射1階、衍射效率、衍射光線
+光栅,guāng zhà · Grating,丝印光栅、光栅周期、光栅變形、光栅參數
+散射,sǎn shè · Scattering,波長散射、光波散射、被動散射
+反射,fǎn shè · Reflection,反射率、反射光、IR 反射、光電反射
+干涉,gān shè · Interference,光干涉、干涉條紋（隱含：光栅工作原理）
+偏振,piān zhèn · Polarization,偏振光（用於高級光柵設計）
+透射,tòu shè · Transmission,透射率、光透射（對比反射）
+衰減,shuāi jiǎn · Attenuation,衰減因子、距離衰減
+折射,zhé shè · Refraction,折射率（丝印墨水 n=1.55）
+周期,zhōu qī · Period,光栅周期、周期變化、周期變形、光柵週期
+線寬,xiàn kuān · Line Width,光栅線寬（填充因子）
+深度,shēn dù · Depth,蝕刻深度、光栅深度
+折射率,zhé shè lǜ · Refractive Index,丝印材料折射率 n=1.55
+應變,yìng zhāng · Strain,應變百分比、應變計算、壓力應變耦合
+紅外,hóng wài · Infrared,IR 傳感、IR 光源、IR 反射、IR 傳感陣列
+傳感器,chuán gǎn qì · Sensor,IR 傳感器、光電傳感、傳感陣列、傳感輸出
+光電,guāng diàn · Optoelectronic,光電耦合、光電二極管、光電效應
+二極管,èr jí guǎn · Diode,光電二極管、二極管陣列
+陣列,zhèn liè · Array,傳感陣列、光電陣列、64 光電二極管
+耦合,ǒu hé · Coupling,光電耦合、壓力-光栅耦合、耦合機制
+反饋,fǎn kuì · Feedback,光電反饋、壓力反饋、閉迴路反饋
+變形,biàn xíng · Deformation,光栅變形、壓力變形、變形周期
+效率,xiào lǜ · Efficiency,衍射效率、光學效率、轉換效率
+圖像,tú xiàng · Image,IR 圖像、熱圖像、圖像輸出
+像素,xiàng sù · Pixel,IR 像素、像素索引、像素強度、像素輸出
+強度,qiáng dù · Intensity,光學強度、光強度、強度分佈、像素強度
+信號,xìn hào · Signal,光學信號、光電信號、信號處理
+計算,jì suàn · Calculate,計算衍射角、計算變形、計算圖像
+模擬,mó nǐ · Simulate,模擬壓力、模擬光學、模擬輸出
+分佈,fēn bù · Distribution,壓力分佈、光學分佈、強度分佈
+彈性,tán xìng · Elasticity,彈性變形、彈性係數、彈性恢復
+恢復,huī fù · Recovery,恢復時間、恢復過程
+響應,xiǎng yìng · Response,光電響應、傳感器響應、響應時間
+分辨率,fēn biàn lǜ · Resolution,光學分辨率、空間分辨率
+丝印,sī yìn · Silkscreen,丝印光栅、丝印材料、丝印墨水
+被動,bèi dòng · Passive,被動像素化、被動光柵、被動反射
+主動,zhǔ dòng · Active,主動驅動（對比 Phase 3 的被動）
+耗散,hào sàn · Dissipation,光學耗散、能量耗散
+統合,tǒng hé · Unified / Integrated,Phase 3-4 統合、統合可視化
+閉迴路,bì huí lù · Closed-Loop,閉迴路反饋系統
+調制,tiáo zhì · Modulation,光學調制、頻率調制（從 SCRIM Haptic 繼續）
+學習計劃,Study Plan · — Phase 3-4 特定,
+快速索引,Quick Reference · — 按筆畫數,
