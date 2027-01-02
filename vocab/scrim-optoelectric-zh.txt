@@ -21,7 +21,7 @@ GlyphKeeper SCRIM Phase 3-4 光電術語表 (Optoelectronic Vocabulary)
   用法: 衍射方程、衍射模式
   關鍵: Grating equation 的核心概念
   
-光栅    (guāng zhà)    Grating           [頻率: 10×]
+光栅    (guāng shān)    Grating           [頻率: 10×]
   筆畫: 10
   Context: 丝印光栅、光栅周期、光栅變形、光栅參數
   用法: 衍射光栅、光柵方程
@@ -89,7 +89,7 @@ GlyphKeeper SCRIM Phase 3-4 光電術語表 (Optoelectronic Vocabulary)
   Context: 丝印材料折射率 n=1.55
   用法: 折射率變化、材料折射率
   
-應變    (yìng zhāng)   Strain            [頻率: 4×]
+應變    (yìng biàn)   Strain            [頻率: 4×]
   筆畫: 12
   Context: 應變百分比、應變計算、壓力應變耦合
   用法: 應變率、應變分析

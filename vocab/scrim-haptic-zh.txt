@@ -45,7 +45,7 @@ GlyphKeeper SCRIM 触觉术语表 (SCRIM Haptic Vocabulary)
   Context: 压力传感器、FSR 传感器
   用法: 传感器读取、传感器数据
   
-引脚    (yǐn jiāo)     Pin               [频率: 3×]
+引脚    (yǐn jiǎo)     Pin               [频率: 3×]
   笔画: 10
   Context: 盲文引脚、GPIO 引脚
   用法: 盲文点引脚、信号引脚
@@ -115,7 +115,7 @@ GlyphKeeper SCRIM 触觉术语表 (SCRIM Haptic Vocabulary)
   Context: smooth 纹理模式
   用法: 光滑表面、光滑触感
   
-粗糙    (cū cáo)       Rough             [频率: 2×]
+粗糙    (cū cāo)       Rough             [频率: 2×]
   笔画: 10
   Context: rough 纹理模式
   用法: 粗糙表面、粗糙触感

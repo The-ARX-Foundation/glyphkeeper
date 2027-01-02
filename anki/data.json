@@ -3730,7 +3730,7 @@
   },
   {
    "g": "校验",
-   "a": "xiào yàn · Checksum / Verify",
+   "a": "jiào yàn · Checksum / Verify",
    "x": "校验位"
   },
   {
@@ -3780,7 +3780,7 @@
   },
   {
    "g": "名称",
-   "a": "míng chèn · Name",
+   "a": "míng chēng · Name",
    "x": "节点名称"
   },
   {
@@ -3842,7 +3842,7 @@
   },
   {
    "g": "引脚",
-   "a": "yǐn jiāo · Pin",
+   "a": "yǐn jiǎo · Pin",
    "x": "盲文引脚、GPIO 引脚"
   },
   {
@@ -3902,7 +3902,7 @@
   },
   {
    "g": "粗糙",
-   "a": "cū cáo · Rough",
+   "a": "cū cāo · Rough",
    "x": "rough 纹理模式"
   },
   {
@@ -4029,7 +4029,7 @@
   },
   {
    "g": "光栅",
-   "a": "guāng zhà · Grating",
+   "a": "guāng shān · Grating",
    "x": "丝印光栅、光栅周期、光栅變形、光栅參數"
   },
   {
@@ -4089,7 +4089,7 @@
   },
   {
    "g": "應變",
-   "a": "yìng zhāng · Strain",
+   "a": "yìng biàn · Strain",
    "x": "應變百分比、應變計算、壓力應變耦合"
   },
   {

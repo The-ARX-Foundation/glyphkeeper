@@ -1,7 +1,7 @@
 glyph,answer,extra
 波長,bō cháng · Wavelength,波長選擇、波長庫、不同波長→不同衍射角度
 衍射,yǎn shè · Diffraction,衍射角、衍射1階、衍射效率、衍射光線
-光栅,guāng zhà · Grating,丝印光栅、光栅周期、光栅變形、光栅參數
+光栅,guāng shān · Grating,丝印光栅、光栅周期、光栅變形、光栅參數
 散射,sǎn shè · Scattering,波長散射、光波散射、被動散射
 反射,fǎn shè · Reflection,反射率、反射光、IR 反射、光電反射
 干涉,gān shè · Interference,光干涉、干涉條紋（隱含：光栅工作原理）
@@ -13,7 +13,7 @@ glyph,answer,extra
 線寬,xiàn kuān · Line Width,光栅線寬（填充因子）
 深度,shēn dù · Depth,蝕刻深度、光栅深度
 折射率,zhé shè lǜ · Refractive Index,丝印材料折射率 n=1.55
-應變,yìng zhāng · Strain,應變百分比、應變計算、壓力應變耦合
+應變,yìng biàn · Strain,應變百分比、應變計算、壓力應變耦合
 紅外,hóng wài · Infrared,IR 傳感、IR 光源、IR 反射、IR 傳感陣列
 傳感器,chuán gǎn qì · Sensor,IR 傳感器、光電傳感、傳感陣列、傳感輸出
 光電,guāng diàn · Optoelectronic,光電耦合、光電二極管、光電效應

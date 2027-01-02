@@ -91,7 +91,7 @@ GlyphKeeper 词汇表 (Vocabulary for Study)
   笔画: 10
   Context: 错误纠正、自动纠正
 
-校验  (xiào yàn)      Checksum / Verify  [频率: 5×]
+校验  (jiào yàn)      Checksum / Verify  [频率: 5×]
   笔画: 12
   Context: 校验位
 
@@ -148,7 +148,7 @@ GlyphKeeper 词汇表 (Vocabulary for Study)
 【第7组】参数和属性 (Parameters & Attributes)
 ─────────────────────────────────
 
-名称  (míng chèn)     Name               [频率: 3×]
+名称  (míng chēng)     Name               [频率: 3×]
   笔画: 12
   Context: 节点名称
 
